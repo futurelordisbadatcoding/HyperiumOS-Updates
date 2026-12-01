@@ -1,0 +1,32 @@
+{
+  "product": "HyperiumOS",
+  "version": "1.0.2",
+  "channel": "stable",
+  "published_at": "2026-12-01T14:07:34+00:00",
+  "notes": "Core system timer, kernel/initramfs hooks, and GNOME Settings integration",
+  "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
+  "signed": true,
+  "packages": [
+    {
+      "name": "hyperiumos-branding",
+      "version": "1.0.2",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.2_all.deb",
+      "size": 67246,
+      "sha256": "458d18794da2d2aadec3018d331b8835468970e5f5fc3a6b49afc4124830816e"
+    },
+    {
+      "name": "hyperiumos-sysmon",
+      "version": "1.0.2",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.2_all.deb",
+      "size": 13836,
+      "sha256": "fe8296567d6885e8d1437c18eb7a622ec755ed35b3763a66eac1efdd3c2e6e2a"
+    },
+    {
+      "name": "hyperiumos-updater",
+      "version": "1.0.2",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.2_all.deb",
+      "size": 29856,
+      "sha256": "84232f9fe2c1b2ac9b136bdda9a9bcad36c2ad9f2b37070923c35b87ece1b0dc"
+    }
+  ]
+}

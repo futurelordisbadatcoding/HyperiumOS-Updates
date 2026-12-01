@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<title>HyperiumOS Update Server</title>
+<style>
+body{background:#080808;color:#f2f2f2;font-family:system-ui,sans-serif;max-width:780px;margin:48px auto;padding:0 20px}
+h1{margin:0 0 8px}p,li{color:#b0b0b0}code,pre{background:#141414;border:1px solid #2a2a2a;border-radius:6px;padding:2px 6px}
+pre{padding:12px 14px;overflow-x:auto}table{width:100%;border-collapse:collapse;margin-top:16px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #222}th{color:#ffffff}
+</style></head><body>
+<h1>HyperiumOS Update Server</h1>
+<p>Channel: <code>stable</code> · Latest Version: <code>1.0.2</code> · Published: <code>2026-12-01T14:07:34+00:00</code></p>
+<p>Core system timer, kernel/initramfs hooks, and GNOME Settings integration</p>
+<h3>Update an Already-Installed HyperiumOS Machine</h3>
+<pre>curl -fsSL https://futurelordisbadatcoding.github.io/HyperiumOS-Updates/connect.sh | sudo bash</pre>
+<h3>Connect via HyperiumOS Updater CLI</h3>
+<pre>sudo hyperiumos-update server set https://futurelordisbadatcoding.github.io/HyperiumOS-Updates --channel stable
+hyperiumos-update check</pre>
+<h3>Published Packages</h3>
+<table><thead><tr><th>Package</th><th>Version</th><th>Size</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><code>hyperiumos-branding</code></td><td>1.0.2</td><td>65 KiB</td><td><code>458d18794da2d2aa…</code></td></tr>
+<tr><td><code>hyperiumos-sysmon</code></td><td>1.0.2</td><td>13 KiB</td><td><code>fe8296567d6885e8…</code></td></tr>
+<tr><td><code>hyperiumos-updater</code></td><td>1.0.2</td><td>29 KiB</td><td><code>84232f9fe2c1b2ac…</code></td></tr>
+</tbody></table>
+</body></html>

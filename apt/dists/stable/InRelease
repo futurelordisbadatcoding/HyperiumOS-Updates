@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Tue, 01 Dec 2026 14:07:34 +0000
+Description: HyperiumOS Workspace APT Repository
+Label: HyperiumOS
+Origin: HyperiumOS
+Suite: stable
+MD5Sum:
+ 186a45c49f845b894d521f8232cda24d              197 Release
+ 9dd0c604dd15955b0e27e241a85225c8             2130 main/binary-all/Packages
+ 3a3136deff0e7f3e1a08c7468fa1a3ae              972 main/binary-all/Packages.gz
+ 9dd0c604dd15955b0e27e241a85225c8             2130 main/binary-amd64/Packages
+ 3a3136deff0e7f3e1a08c7468fa1a3ae              972 main/binary-amd64/Packages.gz
+SHA1:
+ b5aaf95d2c63e8dc4244a2a12c81efa14ca4e589              197 Release
+ 0dbc3d6923cdf4ff9ae516eb70a5db5f0a438d3b             2130 main/binary-all/Packages
+ 5a177e1246a9c1fad79a3fa3f9f75d65e6bf3d0f              972 main/binary-all/Packages.gz
+ 0dbc3d6923cdf4ff9ae516eb70a5db5f0a438d3b             2130 main/binary-amd64/Packages
+ 5a177e1246a9c1fad79a3fa3f9f75d65e6bf3d0f              972 main/binary-amd64/Packages.gz
+SHA256:
+ dd4ea006accaca1dcc5ed33761f577d75e9d55267f385f211f7a99dfca02a0d1              197 Release
+ 168754196d65cdcc864f394c0fc61ff7488ae0a2814a30d405350aaa4c26a0c4             2130 main/binary-all/Packages
+ 47111f09b28ce7aba07ea8a18226b170f71359af2e478261d255f271c1d00e4a              972 main/binary-all/Packages.gz
+ 168754196d65cdcc864f394c0fc61ff7488ae0a2814a30d405350aaa4c26a0c4             2130 main/binary-amd64/Packages
+ 47111f09b28ce7aba07ea8a18226b170f71359af2e478261d255f271c1d00e4a              972 main/binary-amd64/Packages.gz
+SHA512:
+ b543946b686b8434925075cc37a934f34eddf94150493b4a32ba617e5e93b28b8d54ba0bec3fba07672e0a9d87b22eb28767097f39415dd9dcb947be2b6a3468              197 Release
+ e99b503dba9ee14fa0aef0e916cb2d8fcbe749fc2611956def0bbc81976a221ea04530f8427ffc7ccc21c626aba5c98db4bea6c79e193f4a81a8c232382d6963             2130 main/binary-all/Packages
+ 9dec7b291af1b58f00d8c291d9d3e5b9fece88b1a837b103e367864f7be71a0ec33695eee5fd935c7653b0706fef1cf8cdbb63c9dbe8663521cc78b9037226f4              972 main/binary-all/Packages.gz
+ e99b503dba9ee14fa0aef0e916cb2d8fcbe749fc2611956def0bbc81976a221ea04530f8427ffc7ccc21c626aba5c98db4bea6c79e193f4a81a8c232382d6963             2130 main/binary-amd64/Packages
+ 9dec7b291af1b58f00d8c291d9d3e5b9fece88b1a837b103e367864f7be71a0ec33695eee5fd935c7653b0706fef1cf8cdbb63c9dbe8663521cc78b9037226f4              972 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCaw7UpgAKCRCg1v92XoQj
+ZeZKAP9Uea8V6tjVk+UHFn1R7uiORzArow4rLtFFokARWw/w3QEAhdyHDhhfxymG
+CfWxtH93N8ABfelEMD+TNnq1vQmEgww=
+=PBlL
+-----END PGP SIGNATURE-----
