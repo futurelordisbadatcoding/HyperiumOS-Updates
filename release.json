@@ -1,32 +1,32 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "channel": "stable",
-  "published_at": "2026-12-01T14:07:34+00:00",
-  "notes": "Core system timer, kernel/initramfs hooks, and GNOME Settings integration",
+  "published_at": "2026-12-01T15:26:55+00:00",
+  "notes": "Rename Hero Hub to Hyperium Hub",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.2",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.2_all.deb",
-      "size": 67246,
-      "sha256": "458d18794da2d2aadec3018d331b8835468970e5f5fc3a6b49afc4124830816e"
+      "version": "1.0.3",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.3_all.deb",
+      "size": 67254,
+      "sha256": "f1f8e6951f919ea242a84dc78e3d5f90756ff699f13d71b8058a38c457f8c7be"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.2",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.2_all.deb",
-      "size": 13836,
-      "sha256": "fe8296567d6885e8d1437c18eb7a622ec755ed35b3763a66eac1efdd3c2e6e2a"
+      "version": "1.0.3",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.3_all.deb",
+      "size": 13824,
+      "sha256": "525231454bda9264dfb63f26c6eaf3839f2e663cb39da0f7d9be99b717eb5483"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.2",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.2_all.deb",
-      "size": 29856,
-      "sha256": "84232f9fe2c1b2ac9b136bdda9a9bcad36c2ad9f2b37070923c35b87ece1b0dc"
+      "version": "1.0.3",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.3_all.deb",
+      "size": 29844,
+      "sha256": "99c6ef0d73d85a9f5f8bf7278ec54f5ec144cbd1ddea95679931d43621985c45"
     }
   ]
 }
