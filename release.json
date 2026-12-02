@@ -1,32 +1,32 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "channel": "stable",
-  "published_at": "2026-12-01T15:26:55+00:00",
-  "notes": "Rename Hero Hub to Hyperium Hub",
+  "published_at": "2026-12-02T13:46:24+00:00",
+  "notes": "Add updated monochrome and light/dark wallpapers",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.3",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.3_all.deb",
-      "size": 67254,
-      "sha256": "f1f8e6951f919ea242a84dc78e3d5f90756ff699f13d71b8058a38c457f8c7be"
+      "version": "1.0.4",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.4_all.deb",
+      "size": 4275622,
+      "sha256": "dd9387be25d6109e9d063c5efabff304b8956f589180d2c5e6d2263a13ef51af"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.3",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.3_all.deb",
+      "version": "1.0.4",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.4_all.deb",
       "size": 13824,
-      "sha256": "525231454bda9264dfb63f26c6eaf3839f2e663cb39da0f7d9be99b717eb5483"
+      "sha256": "dbfe64fa459d59f3c95cec72851f18e81939cc0ad93238a72f0ce0aab7bbaff0"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.3",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.3_all.deb",
-      "size": 29844,
-      "sha256": "99c6ef0d73d85a9f5f8bf7278ec54f5ec144cbd1ddea95679931d43621985c45"
+      "version": "1.0.4",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.4_all.deb",
+      "size": 29834,
+      "sha256": "cdb10f803d0bb869a85829b7fd8423c63608220fc55a58adc4af90d5ec3f4c1e"
     }
   ]
 }
