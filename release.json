@@ -1,39 +1,39 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.12+test1",
+  "version": "1.0.12+test2",
   "channel": "stable",
-  "published_at": "2026-12-06T16:45:21+00:00",
+  "published_at": "2026-12-06T16:59:31+00:00",
   "notes": "update testing check",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.12+test1",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.12+test1_all.deb",
-      "size": 4555960,
-      "sha256": "ff4c616576302e51605617fa96b15242585e870a4f1d1e7a6e0d16d8a89a48cc"
+      "version": "1.0.12+test2",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.12+test2_all.deb",
+      "size": 4556120,
+      "sha256": "1afb2b861afc26c1ff5fab9a3981baa1c9470487542f7f6b65118d1bb9bfaf55"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.12+test1",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.12+test1_all.deb",
+      "version": "1.0.12+test2",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.12+test2_all.deb",
       "size": 8658,
-      "sha256": "7d4614b5e46ef3dc730b8f816013561338644c49b9d5f19dfe0aa3de2b26a190"
+      "sha256": "efeeb3e8fba08fe08c9715bd8e982bbc965da71f86739373f37d3d64715ad8ef"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.12+test1",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.12+test1_amd64.deb",
-      "size": 356354,
-      "sha256": "41f96fa171eb5523a37b6e1bf31c9e101af68faca4f9378da9d844057aac9727"
+      "version": "1.0.12+test2",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.12+test2_amd64.deb",
+      "size": 416104,
+      "sha256": "e825ab6ff05e55c3d56f98c1a0bfa8ea499b3b8d7fb1666b1f7218e750b939c4"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.12+test1",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.12+test1_all.deb",
-      "size": 33590,
-      "sha256": "d6c48306fb85db0dbfa503db6201f63d4ef1a4e32e99f1f49edfd4425a1744a1"
+      "version": "1.0.12+test2",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.12+test2_all.deb",
+      "size": 33612,
+      "sha256": "b89840d0b7f22ab740efef6266943f19568ba46fefbdf86095bf89c59531638d"
     }
   ]
 }

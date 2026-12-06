@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sun, 06 Dec 2026 16:45:21 +0000
+Date: Sun, 06 Dec 2026 16:59:31 +0000
 Description: HyperiumOS Workspace APT Repository
 Label: HyperiumOS
 Origin: HyperiumOS
 Suite: stable
 MD5Sum:
- 28c0d5ff090d71e0fdc7b70aa3b46536             2115 main/binary-all/Packages
- 70e70c491c627a81e16766f04993cc82              979 main/binary-all/Packages.gz
- 443b2c518bf58f60ee62bb8996d952e7             2847 main/binary-amd64/Packages
- abf2413776819b05476d41074e0e0d05             1223 main/binary-amd64/Packages.gz
+ c85bdfe02703f1791aafa115b31199ed             2115 main/binary-all/Packages
+ 755b0315abea8ccca6e6062b24e1350d              973 main/binary-all/Packages.gz
+ 4c6e64c56926dd6228e6ddd5c63941d1             2847 main/binary-amd64/Packages
+ 5ce0b53cd7061d5f42ff9728a9df3337             1219 main/binary-amd64/Packages.gz
 SHA1:
- 92fe2863c96bbf05a6d356dd081894df73ee2230             2115 main/binary-all/Packages
- 0b76e51e4afddeb52de835b4eaecb41eff9486e6              979 main/binary-all/Packages.gz
- 079978ece9fb6a87aad95b6facf30f34101e8943             2847 main/binary-amd64/Packages
- 8c133403a56cae368272ecae714443e659a60687             1223 main/binary-amd64/Packages.gz
+ f472e25ef45c5429e36c0ab829e37bd243e7f0be             2115 main/binary-all/Packages
+ 55d60f50964aa842d688766550c7c07ef51ad14e              973 main/binary-all/Packages.gz
+ 8eee2f745270f8ad7c8dbeca69a2be460e8b65fe             2847 main/binary-amd64/Packages
+ 9e014ee74c874fffeff1d8a286d2d9a82539e9bf             1219 main/binary-amd64/Packages.gz
 SHA256:
- 60127bc431ce0d55d8fc5ca131fd7cc538779c63fd6687eb9b2fa57c7e89780b             2115 main/binary-all/Packages
- f8f190807b23f4590a93f84438470fc6ed35671a495ec96c1f58c65218c79119              979 main/binary-all/Packages.gz
- f4c654f857d95ae74ce28788460fbb0465848a42d86ade3342a5d188b63b6283             2847 main/binary-amd64/Packages
- 9e0a26e567fb2a850a34ba33a99df0dd3dbacea0afb9f457b022a51b6a669d54             1223 main/binary-amd64/Packages.gz
+ 9ee1e7a51a047dc44bcbe9b8d58ff429e7d97f1fed3bf455eae8dd239490daa7             2115 main/binary-all/Packages
+ 6190d5c59362c884a242b6580537a9aa05734320e0c848a2c25d904a35e872ef              973 main/binary-all/Packages.gz
+ cdf348015b9002cfd233d58f1470d138eadd48660b2e5a7c2cb740e6f7f7366c             2847 main/binary-amd64/Packages
+ 76a60fb1e6865e412025359e3347b3a7c42818476f31e77a401ca285bcd0e0c4             1219 main/binary-amd64/Packages.gz
 SHA512:
- ad208111c72bea51a75fde7e820d75350d429bdb3e2da3a0635c0af9543d2a4f144b41cb9ba2807ecb7931271da80c9ae7c7371a3894bf03b7d4303a6d58ad49             2115 main/binary-all/Packages
- ba200d3f376f28a3faf5c68215db63da931753bf597ddda15663e811b90381a43275f990650b1e88b982efd9177b4122f5085aa6ff08dd9176db44b983c2ec1d              979 main/binary-all/Packages.gz
- 0afff42fde670f766cb0bcb0fe700848b89c8c94472f6afa54bec05db856bae4ffc5c65e0d6df60554072159f7a24b8d384f227249bf5254cf8b4b2341f10762             2847 main/binary-amd64/Packages
- 06dc7f685ccf23013c299aa6ac37746daafd1775e656f15a151a7332d9b47c9e4cc6834fb6949dc5c2b1557cd1ab24ed9895f918b4868f1a550ea0333d7406f3             1223 main/binary-amd64/Packages.gz
+ b33de0b4d489de9209ae6da3fbcd133e4e784bc68e04e045ad3a3e746297dfb26b764238917d622f98c78449de26cd633f853db035bebc2ad094094c9958cb44             2115 main/binary-all/Packages
+ 481ebf12c684e01c45c20f2a7890c794196ec7edd5637791ed4d4a63816f80478461606e95ef93cdb64a097bd27312b1e41ec9c4e675038b283b7f54356e3da3              973 main/binary-all/Packages.gz
+ 2537cd8ea9dff176623c730418526d7cabf43ed25d95e5bb93c6aa95f5cfcdf96b909330beceea29dee24ebf46effd90974bbc48624375a0758a9a302f7afaf8             2847 main/binary-amd64/Packages
+ 92b23e0eed70c47f35e14465a4102112b88647bff9487d0a24259d17a53390d1c5c4f4522c81ec077828dc2227a993e9aa395bebd3c8e17d5447f6e9029eb23a             1219 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCaxWRIQAKCRCg1v92XoQj
-ZSlNAP9kO7WPytB6myOrJ43UeWS8Obf1W7rc5PM234fNp9Y+EwEAq/4ZjmhSkgxs
-Epva5gAiAnU0pFQywHQq26r7+d+x/Ag=
-=52re
+iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCaxWUcwAKCRCg1v92XoQj
+ZeJLAQDWdWFjxvEE8yuGvgPz3AdvY/VTqQ68BSY1XY6Zelx/bQEAxyV0p3fOtYvI
+yMaCqe2W6KnTVG63Rbapnx/iakW4nQQ=
+=68rh
 -----END PGP SIGNATURE-----
