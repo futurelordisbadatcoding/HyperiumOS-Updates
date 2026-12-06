@@ -1,39 +1,39 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "channel": "stable",
-  "published_at": "2026-12-06T14:16:53+00:00",
-  "notes": "Fix Bluetooth reconnection reliability, PipeWire audio stack, and CI update workflow guard",
+  "published_at": "2026-12-06T16:35:17+00:00",
+  "notes": "Rust System Monitor (low RAM), 4 GB installer/zram OOM fixes, and clean 48 kHz login boot sound",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.11",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.11_all.deb",
-      "size": 4280172,
-      "sha256": "bf1f50e220e6efc21ada1429bf878e7c60bd314b6bd0a31651da39f8033ee5fe"
+      "version": "1.0.12",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.12_all.deb",
+      "size": 4555984,
+      "sha256": "d6b41201d9388b9e7d62f1dc29bd53eb0703be20da209f8f5c350ada9e3414c5"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.11",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.11_all.deb",
+      "version": "1.0.12",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.12_all.deb",
       "size": 8654,
-      "sha256": "6b2471d6d08b348a36f5799c506ca684f57b87c05dca8429fb659a6580616ffc"
+      "sha256": "f70a103b140535b94f14bd902914d7318e7a84fe02b8140be12d9b75130e7814"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.11",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.11_all.deb",
-      "size": 41170,
-      "sha256": "434ce131e5e99421c3d3d8bb95148304884c58e83759975153680b814c8c43d2"
+      "version": "1.0.12",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.12_amd64.deb",
+      "size": 356352,
+      "sha256": "7a6b7de0f0f4c38acaa747dd7bf99b178b5b553e82190a41e71ee8d71a8159e3"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.11",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.11_all.deb",
-      "size": 33586,
-      "sha256": "8356143f32b98facf8f4a82e5ef98c0a376911a9742f8b52e47b53e0e3293cc5"
+      "version": "1.0.12",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.12_all.deb",
+      "size": 33584,
+      "sha256": "bfaceec675eb0da3ef56aff3556e5aba48f1e62cf5ca7498a48cdd45d679014b"
     }
   ]
 }
