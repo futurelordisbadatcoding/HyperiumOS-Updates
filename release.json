@@ -1,39 +1,46 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.12+test3",
+  "version": "1.0.12+test4",
   "channel": "stable",
-  "published_at": "2026-12-06T17:15:58+00:00",
-  "notes": "update testing check",
+  "published_at": "2026-12-07T15:27:26+00:00",
+  "notes": "Fix reboot GDM login loop & updater restart; add App Store & .deb installer",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.12+test3",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.12+test3_all.deb",
-      "size": 4556010,
-      "sha256": "bd059747ee4216561567429396621fba338d8ad20827825b56917f33c49227d3"
+      "version": "1.0.12+test4",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.12+test4_all.deb",
+      "size": 4556738,
+      "sha256": "1509c3d8874a858caeee0b424a132a821c2604a71191998f4f95839234ba3e12"
+    },
+    {
+      "name": "hyperiumos-store",
+      "version": "1.0.12+test4",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.12+test4_all.deb",
+      "size": 15742,
+      "sha256": "d634ed340f9916b2a2af2ed43d74bf1bac0e721719f3d41df03707ac0881842a"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.12+test3",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.12+test3_all.deb",
-      "size": 8660,
-      "sha256": "71e8c5b819f77eacf9dcc09aa0ecb07e67db30a9772f21ff5509a53b27be0225"
+      "version": "1.0.12+test4",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.12+test4_all.deb",
+      "size": 8716,
+      "sha256": "09a9d03c7d9ab33ed58a4b04622bfb4847ef059be9c7ce03a467d1dcc778cce4"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.12+test3",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.12+test3_amd64.deb",
-      "size": 416268,
-      "sha256": "cc180e9be8fe2b48f59d60080bf1881a0222b0f5764be49d8f205d774691be29"
+      "version": "1.0.12+test4",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.12+test4_amd64.deb",
+      "size": 416104,
+      "sha256": "d064c73ff54b5893d428fc70b21366695f062f27abd3ecfe65d6e96fcf791c63"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.12+test3",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.12+test3_all.deb",
-      "size": 33596,
-      "sha256": "eca6c7cabd488cff0321e94d4f83cdebae3d0896b5bc2391191801de109e9f84"
+      "version": "1.0.12+test4",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.12+test4_all.deb",
+      "size": 33750,
+      "sha256": "f2f4db6211a2053f31b06f348443ad1cb367055afc49358d98490a81507b769d"
     }
   ]
 }

@@ -1,50 +1,67 @@
 Package: hyperiumos-branding
 Architecture: all
-Version: 1.0.12+test3
+Version: 1.0.12+test4
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
-Installed-Size: 6240
-Filename: pool/main/hyperiumos-branding_1.0.12+test3_all.deb
-Size: 4556010
-MD5sum: facf761694232a00bf4c697701ecaf23
-SHA1: 78b74fec686f8c3e072a9e2f6f03bd28a4c99398
-SHA256: bd059747ee4216561567429396621fba338d8ad20827825b56917f33c49227d3
-SHA512: f1ddf29e6eb2cdd21ed51c337a1f37860c7bc24f0c4b0e0296990bcb644f8198f9b908a0dfe5097c00ef0517aa27ee4019fa58f6be7138b9a1c37a9ce830764e
+Installed-Size: 6248
+Filename: pool/main/hyperiumos-branding_1.0.12+test4_all.deb
+Size: 4556738
+MD5sum: a1d51dbcc7b19b912924cf9228f4b73f
+SHA1: d2db987d4265fa168bdc34bd4d6d770b23b707d8
+SHA256: 1509c3d8874a858caeee0b424a132a821c2604a71191998f4f95839234ba3e12
+SHA512: dcb535eb69c4e6236eb7434c4b632c552e83e14df0a04206f7aa057b7a31ec603476d9836ce7ce0200b3cba9761c6b759db62202fbf3df248eb8a5697405fba4
 Description: HyperiumOS monochrome branding, wallpapers, themes, and System Guard assets
+ Built directly from the HyperiumOS repository.
+
+Package: hyperiumos-store
+Architecture: all
+Version: 1.0.12+test4
+Priority: optional
+Section: admin
+Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
+Installed-Size: 88
+Depends: python3, python3-gi, gir1.2-gtk-4.0, pkexec, apt, flatpak
+Filename: pool/main/hyperiumos-store_1.0.12+test4_all.deb
+Size: 15742
+MD5sum: cf4831039b6da147e0fc7337a3dc5e9c
+SHA1: 9d4ad3ad48acfd592efb29a6a673e5dfe6a9e85f
+SHA256: d634ed340f9916b2a2af2ed43d74bf1bac0e721719f3d41df03707ac0881842a
+SHA512: d567aea645471ca51755c2a76db4fdd7b8e073ee85a45f8e1b21c76d7169b7dcb12f8eacc9397e5801ac3396dfff33c93d97d0e90e60cb70aac27820393a86da
+Description: HyperiumOS App Store marketplace and manual .deb package installer
  Built directly from the HyperiumOS repository.
 
 Package: hyperiumos-sysmon
 Architecture: all
-Version: 1.0.12+test3
+Version: 1.0.12+test4
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
 Installed-Size: 40
 Depends: gnome-shell
-Filename: pool/main/hyperiumos-sysmon_1.0.12+test3_all.deb
-Size: 8660
-MD5sum: 0da183033af304bf93091d7de42944c3
-SHA1: 6c547f26894fe7d3e9d78052b5fbea007ba6857b
-SHA256: 71e8c5b819f77eacf9dcc09aa0ecb07e67db30a9772f21ff5509a53b27be0225
-SHA512: b6cb1ff25ce229c7ee4793ea7e7101879d7dd256fcaa31bbda7915de524b4ab927952bcb47b9d07d508ea35ac40e5ad0ee1e3414e54b790aa6a1e4c120857f21
+Filename: pool/main/hyperiumos-sysmon_1.0.12+test4_all.deb
+Size: 8716
+MD5sum: 135ba8c9e8662fdf99eb7730950a2ac6
+SHA1: 05222e1f221347a2c2928735114c8ce504c1de82
+SHA256: 09a9d03c7d9ab33ed58a4b04622bfb4847ef059be9c7ce03a467d1dcc778cce4
+SHA512: a51503bc38ea87183fa2a05765660bb41d41f7bfb6597788f05dbb744e296bda0623e21aadad0f3dd5c138de9e5def1db3dad9b24bf4d5b30b07a8bf32576337
 Description: HyperiumOS Hyperium Hub GNOME Shell extension
  Built directly from the HyperiumOS repository.
 
 Package: hyperiumos-updater
 Architecture: all
-Version: 1.0.12+test3
+Version: 1.0.12+test4
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
 Installed-Size: 228
 Depends: python3, python3-gi, gir1.2-gtk-4.0, ca-certificates, pkexec
-Filename: pool/main/hyperiumos-updater_1.0.12+test3_all.deb
-Size: 33596
-MD5sum: 49ebcab09fb0415c31ae32430a706ce8
-SHA1: 3259398cda88e3f1ce7e64bac398bfeea4ea9620
-SHA256: eca6c7cabd488cff0321e94d4f83cdebae3d0896b5bc2391191801de109e9f84
-SHA512: 9e25ef57847dd7e5991cfca7cfe1c9cc50ed1c7ada716e8b8ddf90d128a81a32d99b0cf7a0acde2067198a1398737b45751931ea5ed3fa82640d06ba8be2cf14
+Filename: pool/main/hyperiumos-updater_1.0.12+test4_all.deb
+Size: 33750
+MD5sum: 8021ccc651574eb8981cb10d7ee70ff5
+SHA1: 31e9c35244a52144762d3afae2146e8d32b9ca08
+SHA256: f2f4db6211a2053f31b06f348443ad1cb367055afc49358d98490a81507b769d
+SHA512: 880a6f15fb79f7c494a2e761308bf601e9a09d6fe70a7722ba64a58733388d677206e00e4696e2ab8288c76ebf4a2ea7b0de36c16636e5071b7a8b52535c4399
 Description: HyperiumOS monochrome GTK4 System Updater and System Guard
  Built directly from the HyperiumOS repository.
 
