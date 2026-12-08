@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "channel": "stable",
-  "published_at": "2026-12-08T10:11:39+00:00",
-  "notes": "Add HyperiumAI startup autostart and top-bar logo beside Hero Hub",
+  "published_at": "2026-12-08T10:22:47+00:00",
+  "notes": "Include pocketsphinx and pocketsphinx-en-us in HyperiumAI package deps",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.19",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.19_all.deb",
-      "size": 4556784,
-      "sha256": "e5f2cdf50bf2331e49698e7d683ee6870640f0c9ecc0ce2d9373d94706b0f9c2"
+      "version": "1.0.20",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.20_all.deb",
+      "size": 4556794,
+      "sha256": "bfe9a6e1564c929d0f29f0a5e2fd70aab69a7a8bd2f9874e5d2e1fb5c1e10672"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.19",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.19_amd64.deb",
-      "size": 1940956,
-      "sha256": "fb3f3337caa32f6cdc90548250e8b18b253e0d24d6848d39b10178b52bde4e7a"
+      "version": "1.0.20",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.20_amd64.deb",
+      "size": 1940962,
+      "sha256": "1d7662770f4b9b8ebec02bafe779a3863dd239b5a29cceeb4250f4081c26fadb"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.19",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.19_all.deb",
-      "size": 15732,
-      "sha256": "5eb2b39e319978ec5ce756b3f1292b556f8b343c5484e1919b5d6edc7965bbd2"
+      "version": "1.0.20",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.20_all.deb",
+      "size": 15726,
+      "sha256": "8dbf1848c412873e9796505ccbc5182503b8ef67254d01c43dd59e64e2f9c7c2"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.19",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.19_all.deb",
-      "size": 8710,
-      "sha256": "6b7d022a8f9a970c0c7a9a94d57d9d512c6e2c8f949c097a053f75fa541ac758"
+      "version": "1.0.20",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.20_all.deb",
+      "size": 8712,
+      "sha256": "df36b3390370cc22ccc50844ef0df42db94c1ad905e77e5007d8fd7fa4782008"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.19",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.19_amd64.deb",
+      "version": "1.0.20",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.20_amd64.deb",
       "size": 416264,
-      "sha256": "f38fec41185dbad77c73161c98a7cc267a7b9281ff11f33d45f8f99eda273479"
+      "sha256": "2e5b98099084a41695212e74d8fa257d4ad2c1f9980ddb551f575e7bb3fe18da"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.19",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.19_all.deb",
-      "size": 33734,
-      "sha256": "98a9745e2ef31a6c70130fb3840a7c41deba216566987d611ffd92f10b153515"
+      "version": "1.0.20",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.20_all.deb",
+      "size": 33778,
+      "sha256": "c81f580f762843774528c9f5c84115197947ae2acde4323c738678ebd4e28776"
     }
   ]
 }
