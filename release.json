@@ -1,46 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.12+test4",
+  "version": "1.0.13",
   "channel": "stable",
-  "published_at": "2026-12-07T15:27:26+00:00",
-  "notes": "Fix reboot GDM login loop & updater restart; add App Store & .deb installer",
+  "published_at": "2026-12-08T01:55:52+00:00",
+  "notes": "Add hyperiumos-jarvis voice assistant, Hermes AI bridge, and Siri-style overlay",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.12+test4",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.12+test4_all.deb",
-      "size": 4556738,
-      "sha256": "1509c3d8874a858caeee0b424a132a821c2604a71191998f4f95839234ba3e12"
+      "version": "1.0.13",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.13_all.deb",
+      "size": 4556956,
+      "sha256": "afe887848f7dd990460226052704f7fa349cb1f2e9162d34c3720c8e4c4bdd0e"
+    },
+    {
+      "name": "hyperiumos-jarvis",
+      "version": "1.0.13",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.13_amd64.deb",
+      "size": 1913548,
+      "sha256": "4ab2ffec9cc9ea29d839f0872606dd3b594e7aa1734c143bae66fa92c809dfe8"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.12+test4",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.12+test4_all.deb",
-      "size": 15742,
-      "sha256": "d634ed340f9916b2a2af2ed43d74bf1bac0e721719f3d41df03707ac0881842a"
+      "version": "1.0.13",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.13_all.deb",
+      "size": 15722,
+      "sha256": "663c44e5dab6c44a5b741ea0ab6cb31cbd6f66fc3619dc60353f7d71eff68e23"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.12+test4",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.12+test4_all.deb",
-      "size": 8716,
-      "sha256": "09a9d03c7d9ab33ed58a4b04622bfb4847ef059be9c7ce03a467d1dcc778cce4"
+      "version": "1.0.13",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.13_all.deb",
+      "size": 8710,
+      "sha256": "3498df7b8670fdfd40123d78a5ad09b99ff411fa0753cb65f4d0f99798be6aa7"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.12+test4",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.12+test4_amd64.deb",
-      "size": 416104,
-      "sha256": "d064c73ff54b5893d428fc70b21366695f062f27abd3ecfe65d6e96fcf791c63"
+      "version": "1.0.13",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.13_amd64.deb",
+      "size": 416098,
+      "sha256": "5349cfb95f0c1049fec13b95ca0a401996d31bb1778abb93c531f3255fc61322"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.12+test4",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.12+test4_all.deb",
-      "size": 33750,
-      "sha256": "f2f4db6211a2053f31b06f348443ad1cb367055afc49358d98490a81507b769d"
+      "version": "1.0.13",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.13_all.deb",
+      "size": 33730,
+      "sha256": "3c64b857d24728eef8b562fea60ec7494ea24ef585d6e2ab595384ff47a5db17"
     }
   ]
 }
