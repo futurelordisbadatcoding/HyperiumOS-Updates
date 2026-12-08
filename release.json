@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "channel": "stable",
-  "published_at": "2026-12-08T01:55:52+00:00",
-  "notes": "Add hyperiumos-jarvis voice assistant, Hermes AI bridge, and Siri-style overlay",
+  "published_at": "2026-12-08T02:11:14+00:00",
+  "notes": "Rename assistant to HyperiumAI and set default wake phrase to Hey Hyperium",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.13",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.13_all.deb",
-      "size": 4556956,
-      "sha256": "afe887848f7dd990460226052704f7fa349cb1f2e9162d34c3720c8e4c4bdd0e"
+      "version": "1.0.14",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.14_all.deb",
+      "size": 4556728,
+      "sha256": "234254be26a8632a4dce784f1d655b5436d18a666e040b73ee027c1c7586fe15"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.13",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.13_amd64.deb",
-      "size": 1913548,
-      "sha256": "4ab2ffec9cc9ea29d839f0872606dd3b594e7aa1734c143bae66fa92c809dfe8"
+      "version": "1.0.14",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.14_amd64.deb",
+      "size": 1913574,
+      "sha256": "df2a6151dfcb33202893d59aa56cc152485b45da45e17a2ba4bfcd9038db6c44"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.13",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.13_all.deb",
-      "size": 15722,
-      "sha256": "663c44e5dab6c44a5b741ea0ab6cb31cbd6f66fc3619dc60353f7d71eff68e23"
+      "version": "1.0.14",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.14_all.deb",
+      "size": 15716,
+      "sha256": "a871bfbc1c8eaa3b0c3610e2a71e852b8af3826df939fce99918c7dbdeb87ce0"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.13",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.13_all.deb",
-      "size": 8710,
-      "sha256": "3498df7b8670fdfd40123d78a5ad09b99ff411fa0753cb65f4d0f99798be6aa7"
+      "version": "1.0.14",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.14_all.deb",
+      "size": 8712,
+      "sha256": "cda7fa0c34dea441c654f289c87c355e23b9e781c05fb1479f0d0cf5c0efac86"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.13",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.13_amd64.deb",
-      "size": 416098,
-      "sha256": "5349cfb95f0c1049fec13b95ca0a401996d31bb1778abb93c531f3255fc61322"
+      "version": "1.0.14",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.14_amd64.deb",
+      "size": 416102,
+      "sha256": "1081690e196b092745d8a6d5db1d007cfe525c962ef14ffa582fdb4f2afc891a"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.13",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.13_all.deb",
-      "size": 33730,
-      "sha256": "3c64b857d24728eef8b562fea60ec7494ea24ef585d6e2ab595384ff47a5db17"
+      "version": "1.0.14",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.14_all.deb",
+      "size": 33728,
+      "sha256": "89495f005c5e14cc4aef2bb1bc9d3f23efc67d82806e264638ffb49991f9ccd9"
     }
   ]
 }
