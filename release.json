@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "channel": "stable",
-  "published_at": "2026-12-08T02:56:59+00:00",
-  "notes": "Simplify HyperiumAI settings to clear Model Settings UI",
+  "published_at": "2026-12-08T03:21:11+00:00",
+  "notes": "Fix Hermes gateway startup and auto-start from Model Settings",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.16",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.16_all.deb",
-      "size": 4556688,
-      "sha256": "1b01f379c7abe160176c77c37e85a1598d71daecd7010ece78657a606c72cccf"
+      "version": "1.0.17",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.17_all.deb",
+      "size": 4556884,
+      "sha256": "68107cc51d6c6cf14a7be87591aa6a8ebec887bb7d55c45fc1827b6751271e13"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.16",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.16_amd64.deb",
-      "size": 1914218,
-      "sha256": "0aa7bfb582945574c735886811fa3ce97796509f762a8c5ed513c5ac88a931f4"
+      "version": "1.0.17",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.17_amd64.deb",
+      "size": 1914558,
+      "sha256": "edb9edafb3efa0942f5c9f5379fc25bef18b554c19f7c45b676b03d49a57d125"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.16",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.16_all.deb",
-      "size": 15732,
-      "sha256": "79750db8370dcc8035b06dadfcd3bf3832bd9385299deeee048e23c6eb66aed9"
+      "version": "1.0.17",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.17_all.deb",
+      "size": 15736,
+      "sha256": "3a3e8d93e9b3f84a6f57bfebebcce7b2dfd2c44b3032d9021166dca2ce4c2a8b"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.16",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.16_all.deb",
-      "size": 8714,
-      "sha256": "1f8536179b2550be313ee709dbc67b285d39ada14de92818ff000c2ef23140ae"
+      "version": "1.0.17",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.17_all.deb",
+      "size": 8718,
+      "sha256": "d4ce729fd81cb3e355b7f8122f20e13f9589dc44120b1be367deb73eeac17a9e"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.16",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.16_amd64.deb",
-      "size": 416120,
-      "sha256": "27c8ab80b67f0cc810f88e70dfd488670c0dd6b35b24eda4562e046d0198f3bb"
+      "version": "1.0.17",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.17_amd64.deb",
+      "size": 416106,
+      "sha256": "1e349807f652ce3a577177cb812de2590e8b95145325845f1761a3739431cf15"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.16",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.16_all.deb",
-      "size": 33736,
-      "sha256": "0ce6fadcf4380c179e83a579ca90b72bea4fa9aeda3f71c0ae954c9c3d0df3c0"
+      "version": "1.0.17",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.17_all.deb",
+      "size": 33734,
+      "sha256": "a1604f2f053f2f8172cea26fc968dd4b72e318e5b67123d2982d8571a09b8a18"
     }
   ]
 }
