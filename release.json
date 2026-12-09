@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "channel": "stable",
-  "published_at": "2026-12-09T04:43:37+00:00",
-  "notes": "Use stock GNOME top-bar clock/calendar and retire Hero Hub extension",
+  "published_at": "2026-12-09T06:23:41+00:00",
+  "notes": "Prevent stuck Thinking turns and add Hey Hyperium barge-in during speaking",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.25",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.25_all.deb",
+      "version": "1.0.26",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.26_all.deb",
       "size": 4557356,
-      "sha256": "fd2a3d48d81c695647a100a7a2a834207415f538d4ef419ec74d7c530d376312"
+      "sha256": "d98a6e1474c1ba35802904ed1877ccf82ab31e8033e05f622006a0952556e7b9"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.25",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.25_amd64.deb",
-      "size": 1961810,
-      "sha256": "712f18176fcff3f78b68dee7b215394fd1a507b5ffbd3fb049a63b37ca235153"
+      "version": "1.0.26",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.26_amd64.deb",
+      "size": 1970688,
+      "sha256": "b29c7b49b331f493e1da56763b049aba9ae11d9e643abf2716a79fb87f34541b"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.25",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.25_all.deb",
-      "size": 15784,
-      "sha256": "b0be6ed43bcedd728767169e04f7c50ab2bbef4ddd325abd48a11bc8e5be3788"
+      "version": "1.0.26",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.26_all.deb",
+      "size": 15782,
+      "sha256": "353fae72088236eca6380f61e89666e70ec30a4c4a9bcb1d03fe91365a51b95e"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.25",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.25_all.deb",
+      "version": "1.0.26",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.26_all.deb",
       "size": 1384,
-      "sha256": "33c0f1b728aa07a6d84d7427741930075e46534296dc0217302296ee9be41bd1"
+      "sha256": "dcfb8b3612aed3c79453d701de152c40f86b7e7f4356a9881c7282427b722b11"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.25",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.25_amd64.deb",
-      "size": 416264,
-      "sha256": "f7c295eea5f35b23b2c5f84976efd8d665aa05c60468fe1f03fb557df882c2ca"
+      "version": "1.0.26",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.26_amd64.deb",
+      "size": 416112,
+      "sha256": "84be5c24041fe38c23db0c6051347ac46edb867b4694cc908d1bd9e373509593"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.25",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.25_all.deb",
-      "size": 34026,
-      "sha256": "865b6b2c9bf846927ad71861eeff556c0c66ef07b036d4f54716fbd8979c07f7"
+      "version": "1.0.26",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.26_all.deb",
+      "size": 34032,
+      "sha256": "fd06641787fc7a6fa9889921a3f7a90d40d9863168ab8a8ff50b8b209464d4a6"
     }
   ]
 }
