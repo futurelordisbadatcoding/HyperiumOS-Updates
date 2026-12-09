@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.30",
+  "version": "1.0.31",
   "channel": "stable",
-  "published_at": "2026-12-09T15:30:47+00:00",
-  "notes": "jarvis: fix voice CPU spin-wait, playback underruns, and fast responsiveness",
+  "published_at": "2026-12-09T15:56:01+00:00",
+  "notes": "jarvis: add 45s follow-up conversation hold and bigger boxless top monochrome overlay",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.30",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.30_all.deb",
-      "size": 4557348,
-      "sha256": "ffc96ba6db999fb1a7bf11f5e301f2edf15a8e4b071803a421ccd43378a8ada3"
+      "version": "1.0.31",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.31_all.deb",
+      "size": 4557386,
+      "sha256": "b93cae4b24db55bb4067a3be3132a0dad4fb944e86d3db7acef09f4abc54d0d7"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.30",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.30_amd64.deb",
-      "size": 1999508,
-      "sha256": "b8b08479d7211fd3da4cb0f85fe2847e002bb9daaa124b831a379c12fa2a0606"
+      "version": "1.0.31",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.31_amd64.deb",
+      "size": 2001598,
+      "sha256": "25b270f1e4d4bb34c7072050196a8e121e89ee1a3019bea0582a550f0255cb5e"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.30",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.30_all.deb",
-      "size": 15784,
-      "sha256": "a58131075c7a7ce560e7ad919277821360f0ba996493321435bd18e33acd9aa0"
+      "version": "1.0.31",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.31_all.deb",
+      "size": 15786,
+      "sha256": "734d5616b3c6bce0c880a1cb1f42070ac127d1175bd6978abb041e16f88429f2"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.30",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.30_all.deb",
+      "version": "1.0.31",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.31_all.deb",
       "size": 1384,
-      "sha256": "024067edfcd29329cf77fcbd04c1502b6e838cf3d103b08fbfd5f547a1f32460"
+      "sha256": "1411715b7d48804a5f55663fd9135439ef3cfe828407da88e8f9d32b4d67554c"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.30",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.30_amd64.deb",
-      "size": 416100,
-      "sha256": "9e1c94a8b3c813869cf7d208d633f247f6b8c1cf75b29e64004204a0da97b4c6"
+      "version": "1.0.31",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.31_amd64.deb",
+      "size": 416106,
+      "sha256": "b21d3d9443c0345e25513f3178309b72da504712e555b88a76435885a64b75c5"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.30",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.30_all.deb",
-      "size": 34014,
-      "sha256": "d008e454fd4f9d750719b68fdc04151129d0958a16d79d1faabd79baca08dc13"
+      "version": "1.0.31",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.31_all.deb",
+      "size": 34044,
+      "sha256": "55f8200c6677e43cd00f81ffb4a0381993da14daaaa30fb49c4a9b89f1f67638"
     }
   ]
 }
