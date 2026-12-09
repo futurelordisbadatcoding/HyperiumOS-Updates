@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "channel": "stable",
-  "published_at": "2026-12-09T16:09:00+00:00",
-  "notes": "jarvis: remove dark boxes, add fade-in bloom, and smooth speaking text reveal",
+  "published_at": "2026-12-09T16:24:29+00:00",
+  "notes": "jarvis: add translucent glass styling, clarifying follow-ups, and voice self-dismiss",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.33",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.33_all.deb",
-      "size": 4557392,
-      "sha256": "bc96e572acf286a420b9f9408f8e8babc7d7476edf70f11573e29577cca54720"
+      "version": "1.0.34",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.34_all.deb",
+      "size": 4557426,
+      "sha256": "1909167bfd3661a233a658a55ace7174a23b696793fb5c90d454ef8bff198f7a"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.33",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.33_amd64.deb",
-      "size": 2001366,
-      "sha256": "f1d5fb7c7488bbd61f88fda2f7a57f838b299344030242a6bf2f09183ef2702b"
+      "version": "1.0.34",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.34_amd64.deb",
+      "size": 2002936,
+      "sha256": "d4cfabe95d4bd749e5bfe1441b03bb8101b89fe83cfe25ec23f36dd079b75d41"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.33",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.33_all.deb",
-      "size": 15784,
-      "sha256": "f025cb4e3b4774121d0ef7e7c74488bb7df2615b27747bc9d6baceda5ae98960"
+      "version": "1.0.34",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.34_all.deb",
+      "size": 15786,
+      "sha256": "a5c4049f06d01ce0d23987b4673d35976426699ed14295fbb459eb7b50f5492b"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.33",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.33_all.deb",
-      "size": 1386,
-      "sha256": "1cb1554786b1d68e5ba1f7b4bbfbef3c961dc7869e0b4d34eea2efc842f8ceba"
+      "version": "1.0.34",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.34_all.deb",
+      "size": 1384,
+      "sha256": "925e1bfa222587995128c55a1d894aea4ec42b5d99f3f4d46775cccbf2fb8e6b"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.33",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.33_amd64.deb",
-      "size": 416268,
-      "sha256": "8126c9d05d35fd959a601217b2fb3650a3f914ea890ebc9086775b89545c9b25"
+      "version": "1.0.34",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.34_amd64.deb",
+      "size": 416266,
+      "sha256": "1b03d1c366404f2edecca1ce8926b1a3680d855dece23cd96ad7ac6d712d39ea"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.33",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.33_all.deb",
-      "size": 34032,
-      "sha256": "82b9b2777633582d627a38bff8cdfef5f5c16e74ae36849def5da3ddc7210c25"
+      "version": "1.0.34",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.34_all.deb",
+      "size": 34022,
+      "sha256": "1999b0bcaac940fe4a8312ecf275e59a1bb1fe35bfffebff457083477cc2cd74"
     }
   ]
 }
