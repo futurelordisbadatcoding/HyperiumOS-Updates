@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Wed, 09 Dec 2026 06:23:40 +0000
+Date: Wed, 09 Dec 2026 09:24:22 +0000
 Description: HyperiumOS Workspace APT Repository
 Label: HyperiumOS
 Origin: HyperiumOS
 Suite: stable
 MD5Sum:
- 8983d381cc111ad345928daf88ab2bfc             2837 main/binary-all/Packages
- 326f564726da47e06745e7f84739a96d             1235 main/binary-all/Packages.gz
- 7ae8ecc4c42d06e4b703cd7864fc32cf             4354 main/binary-amd64/Packages
- 7bbbf2ccf6139c7cb62fcfada4fa01c2             1786 main/binary-amd64/Packages.gz
+ 9b351669a7078c01d57368852fdd97bf             2837 main/binary-all/Packages
+ 583df2d6e5a4f792a14885165f7f360b             1230 main/binary-all/Packages.gz
+ 1264c669df4d77adf87d4e8c2e4d56ab             4354 main/binary-amd64/Packages
+ d8c676ec2e85772af723d14e59efe5bb             1782 main/binary-amd64/Packages.gz
 SHA1:
- 91c8dc3f711e56b489f4a92ccb73b8275dbf8211             2837 main/binary-all/Packages
- 2a87c7aa8587ac42aaf16349feb15feecfed6b67             1235 main/binary-all/Packages.gz
- 7672fe559bd34f2b8f97f17e712490df33826daa             4354 main/binary-amd64/Packages
- 080c05d6c284472e7d2753a94a05a8ac03feeed3             1786 main/binary-amd64/Packages.gz
+ dd57d6640307b014e6a8a98d46eaee4513c864bf             2837 main/binary-all/Packages
+ 1a2a60d366a8295f68c212d06cffdf93048f669f             1230 main/binary-all/Packages.gz
+ 1095868488eb84039e24ea1e5ac80c0cdad0464f             4354 main/binary-amd64/Packages
+ f364a4c2d9ed1b310e0f04f409d56ad4824d30c9             1782 main/binary-amd64/Packages.gz
 SHA256:
- f5f0d5bf82e4c605aee7899e620565ae5be5cff5a89b4eacac2eed2caea62dc9             2837 main/binary-all/Packages
- 56be462a917f33cb0f278c8614ae2cef37f72a11667e488f0885e8a32b221a3b             1235 main/binary-all/Packages.gz
- cd7d41f9cfdedc1d3aca4cc1f038b54cc4c44a1696d7398aa46a6808ddda19a6             4354 main/binary-amd64/Packages
- d05c853b53d311b3a81f807170c3e5ee8aae6752ff95a46fafdd0e0e6c4eb707             1786 main/binary-amd64/Packages.gz
+ 36aca8e66403cfaee3d5d6eac21993d880805bcf04ede5e5b5bb4492aee79f66             2837 main/binary-all/Packages
+ f8697d83e28ff41129fb9478207fa95d9d1de6c6075f67e7f4e646b648375fb6             1230 main/binary-all/Packages.gz
+ 545663a4d9f71bdadace4a72594235c114aadec99cd322f1cdb426e6fdb625a3             4354 main/binary-amd64/Packages
+ c5e7f113f7766dd114369dbb50cf870ec9f219bf189f9e10628630e1aac23cd6             1782 main/binary-amd64/Packages.gz
 SHA512:
- aec2a35745721eb4eff1a447f41ae7ee8972c8527d01e26b6add951923856cf1c894096ace0b1e642141f9db636a404ca376e76154f63d107532fa03b99239e7             2837 main/binary-all/Packages
- d675fed2a6d460aedc99c91a71c49f4b0b3a2a713dad57f8d7e517198b74277580db4311cbd3532120c919f7d4c06a072c8ae38536db87d791d99dc599e54a9f             1235 main/binary-all/Packages.gz
- 792c4425978a38c979d387377827a1963edd0554d2d836890ef8b4f8d92adbb806bc70e60249a2370e18a94e9558ce2d4315f6a976c974d5914f55f514c6b594             4354 main/binary-amd64/Packages
- ea8499b995001476fd1f9513c1ea67ba4a6bde7e2543d7f344de8ad99b17ab27289bbfa97314affd365219fadb37adf97f21606eef37dcda2aef608a11538aea             1786 main/binary-amd64/Packages.gz
+ de668bb13b5657a40a115e0b4ffcd530a293f80a5af1cf5e1b0bba17f5fd2b4f82ac85d8a14f90ae7770a632257cbd8f7e80598d823b21413e8f49080dd5c983             2837 main/binary-all/Packages
+ 8e583fe1febc8fd5ce63e6e6d6e0a72edaeb9a971032906144a26c53dd97621a1d143b6f86796ce80ae741bd15654b810023f55a84b0b4aed7e1895c134bdf04             1230 main/binary-all/Packages.gz
+ f95768a7f8c7838f7a21944ff8d6ca67aa2b0453886416389621bb1f8b83ef7879080e37a926cf997c217475b067e831615a5aac94e0f1223af5943265548538             4354 main/binary-amd64/Packages
+ 4571a8f62db97779deb2447f6e83d480d368312314be584b5bfd9973cc76c3e545c2e0354f59e974d0a8549a1dacfe994e692246458c3e69c339b57d3e78df0e             1782 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCaxjz7QAKCRCg1v92XoQj
-ZR6rAQCtpsEiqxJJ8c9ngaKUiap9n3UN2Hoh7P47aRQ50XZkjAD9GIVI4oIMXT7n
-0EahniI8Q+Q0cYaRro/vGgwTybxcBws=
-=G8bU
+iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCaxkeRgAKCRCg1v92XoQj
+ZSl1AP4mMIUN/awHpAV9PK8yEQDtCCoPWD+x2O9foqdCQB4L/QEA36Hjyf8ouxRa
+RK9XFpVgigiioTzBpSNshWCD4kA58AM=
+=RjFp
 -----END PGP SIGNATURE-----
