@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "channel": "stable",
-  "published_at": "2026-12-11T05:58:21+00:00",
-  "notes": "jarvis: switch Thai voice to NiwatNeural with Google neural TTS failover",
+  "published_at": "2026-12-11T06:24:15+00:00",
+  "notes": "jarvis: fix STT cancel-safety desync, whisper-cli fallback, and pre-warm worker",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.37",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.37_all.deb",
-      "size": 4558166,
-      "sha256": "844b65f5b2c8d629900146989b72146c739e9056c9dc2537586cea8ef039e002"
+      "version": "1.0.38",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.38_all.deb",
+      "size": 4558138,
+      "sha256": "79f471288fcdd869ff1a7b60ac8786e8bf9a3b49d545d518e63329f2eac76d6b"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.37",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.37_amd64.deb",
-      "size": 2044474,
-      "sha256": "e011f38d9760fcd8eb733786efe1bc59c95e022d268c2b1b7244f556c8822a6a"
+      "version": "1.0.38",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.38_amd64.deb",
+      "size": 2048290,
+      "sha256": "15ffe00df8ab5ef0aeb93d2b779a203e53f2c449706fd7615bf8c398f644f9dc"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.37",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.37_all.deb",
-      "size": 15788,
-      "sha256": "c78dbcdea013050192805cdc8d79182c7dce6931da5b7f0e12c63465e5fdf1c6"
+      "version": "1.0.38",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.38_all.deb",
+      "size": 15780,
+      "sha256": "1f23914c8156dc76348f58ef0a2f3442633cb9bdaecfb6acce50726b24985ba5"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.37",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.37_all.deb",
-      "size": 1386,
-      "sha256": "ecb5651cd40684885c5b57cda6af2eccedf90a5c9d0d3b82d222196aff9434dc"
+      "version": "1.0.38",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.38_all.deb",
+      "size": 1384,
+      "sha256": "14788f78655ac241b76c0c9d2ea34425c4025dd7d0dfe3e97e8b3dcbc84b60b6"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.37",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.37_amd64.deb",
-      "size": 416110,
-      "sha256": "c85ba3e092a24425bc50126e37baf29687b4cb600b0b04991f54c9ba4eb08188"
+      "version": "1.0.38",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.38_amd64.deb",
+      "size": 416100,
+      "sha256": "c2ff8880cbbc799dfe67689a6f3105c71ee69e0d76862f04a99fa8b04d335601"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.37",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.37_all.deb",
-      "size": 34014,
-      "sha256": "abb32c40633faa63b1e4218ae45bab360a5ff896536eb693ae90e7b3e51c2bd9"
+      "version": "1.0.38",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.38_all.deb",
+      "size": 34018,
+      "sha256": "7ef4b69b366e54fb0b2dfb939bed5f7db081970391a5664beb9d69706348088e"
     }
   ]
 }
