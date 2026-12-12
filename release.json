@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "channel": "stable",
-  "published_at": "2026-12-12T14:29:13+00:00",
-  "notes": "updater: ensure hyperiumos-jarvis is installed via connect.sh and OS updates",
+  "published_at": "2026-12-12T15:51:17+00:00",
+  "notes": "jarvis: auto-install hermes-agent, support LAN/remote gateways, and stream backend health",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.41",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.41_all.deb",
-      "size": 4558160,
-      "sha256": "184af812c52e57b5ff0f2aa7467c9ebfe74f15820f4b70df6fcf44645196c8a3"
+      "version": "1.0.42",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.42_all.deb",
+      "size": 4558184,
+      "sha256": "288c196f80e0a6af5fa2f500d9f7d634cb8b11698724a3ec8ce20e65b96ab8af"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.41",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.41_amd64.deb",
-      "size": 2049778,
-      "sha256": "8ca897c593f1635453291125f864f6f2a9eb03da88a93a069cdcf16662898aca"
+      "version": "1.0.42",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.42_amd64.deb",
+      "size": 2060272,
+      "sha256": "4e844ed7721743ee938f30c170b0ce68dc16590482023f539987cea2c0b9de5d"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.41",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.41_all.deb",
-      "size": 15784,
-      "sha256": "5cdc8ba8a683d133af65343b509a9bac1148b76e6cfb7f1b2d23d919979d64a6"
+      "version": "1.0.42",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.42_all.deb",
+      "size": 15792,
+      "sha256": "7c86fa907964d9b2b13dd315a236b981f3f0325c3611f38967b3b56b9a441fd5"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.41",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.41_all.deb",
+      "version": "1.0.42",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.42_all.deb",
       "size": 1386,
-      "sha256": "217dc4efc08b38e05311a25da35fa26435cdb45be93d35bd1be7ff49e305a423"
+      "sha256": "124a4e0b828b7ca7730f18709891e24e9e23fa021b565211edf7c39d8fc61fed"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.41",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.41_amd64.deb",
+      "version": "1.0.42",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.42_amd64.deb",
       "size": 416262,
-      "sha256": "06e5cce52db03351eb3a95ceef2bb2dbb9f2ae22502a0b6eddf6d6cf29378277"
+      "sha256": "5a31e41a3a855c8deb8d9117b06d7bd541bff0af3d88087e65d12e30ff9879a1"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.41",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.41_all.deb",
-      "size": 34066,
-      "sha256": "980aa770a2d8b2468c48ff439e6f61d0f6484442d6fb9a7078e1cb4125b38a55"
+      "version": "1.0.42",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.42_all.deb",
+      "size": 34064,
+      "sha256": "da8232f3aa111c38e51d5ab57e8e1e717538260507b1d48f833800384d0f6454"
     }
   ]
 }

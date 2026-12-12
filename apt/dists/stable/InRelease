@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sat, 12 Dec 2026 14:29:13 +0000
+Date: Sat, 12 Dec 2026 15:51:17 +0000
 Description: HyperiumOS Workspace APT Repository
 Label: HyperiumOS
 Origin: HyperiumOS
 Suite: stable
 MD5Sum:
- 4c72f94986d62d0003b228e591736a35             2837 main/binary-all/Packages
- 6858383a50525daf503010139f081ce5             1237 main/binary-all/Packages.gz
- 8f506236f117b05c19bab37451f12d8b             4388 main/binary-amd64/Packages
- e0b8ee7161279a86fcef0e8b038016c2             1804 main/binary-amd64/Packages.gz
+ bb02e4a7a7e8ef100024ead89bd694b1             2837 main/binary-all/Packages
+ a0f8a5f62735dfab9bcf9c42fb50f45a             1237 main/binary-all/Packages.gz
+ b91e0332dff99ae68229e60211a0ae92             4393 main/binary-amd64/Packages
+ bd47d8ab3fe20214dbe78d6a227f42bc             1810 main/binary-amd64/Packages.gz
 SHA1:
- 36696bc3d99d09dca1c08feeb0f403d7250c21f8             2837 main/binary-all/Packages
- f7dc2a2647553ecdf905bdcad0dfeb3b53f01547             1237 main/binary-all/Packages.gz
- a2d795948ad29159db82dc7ec4a8167eeea78e87             4388 main/binary-amd64/Packages
- cfa4d0c04a9dc2d80cfe76e509cd5e8a3d017d4e             1804 main/binary-amd64/Packages.gz
+ ed8dde4a12304cb58faaecd73006e195690b68e3             2837 main/binary-all/Packages
+ 3ade994ccaa2c13a9ff4ff99fb7e377d4a6eb8de             1237 main/binary-all/Packages.gz
+ 6f32020050cfd3df7b8c13930b98565f1054ff69             4393 main/binary-amd64/Packages
+ 833755289c82991724c8e13e1b2023784869a246             1810 main/binary-amd64/Packages.gz
 SHA256:
- 065213ffaa3ff4a6d1ace0093b924fa79bedfd3767dd545ab8907a8c9d57b549             2837 main/binary-all/Packages
- 868c8a2c5ea1eeb9becb7dcb7eaf7caef9578f9db4d7ea15c21cf52d060858e6             1237 main/binary-all/Packages.gz
- a3e023b7b3832d175df0ff4e3416c1876d213b5dcf217751c2681db0dd7b0f62             4388 main/binary-amd64/Packages
- cf58d0359a7d6464e0fce7d379b6659483e7ea3939df006e7201c691d96c584c             1804 main/binary-amd64/Packages.gz
+ 1d5dae4c7b2ebdfb6f834067787716737ed415eff9757c1ad275d564486da937             2837 main/binary-all/Packages
+ 6dacccdcc3e74ea7d63889012785749910a509188a4a5039c80ec86418fbc9f8             1237 main/binary-all/Packages.gz
+ 9af4a8157005dd100abfec848d59e692717ae1b41163f61402331ea4216521a3             4393 main/binary-amd64/Packages
+ 726aae62d10cc0240f07781a35a3c677cbd0de3f13724928f0a5c9cd8793d0d0             1810 main/binary-amd64/Packages.gz
 SHA512:
- 6ff2526c46679bbfe462b5effa271410bdd3bfb4071b1a77cf04299f2efdd2416714b0f1a1f1ab65ce6f3063d7828022f4521fdc5d0e6ed215b592362e1d9abb             2837 main/binary-all/Packages
- 0b27bb8bd5e0ccb096dc5ee336f9ed62c8024d3bcc72dd694c70834817b3bf0c4dc4bb66b0014f4b067e728f071348a1cb25975bd68ff9fe6196546166102815             1237 main/binary-all/Packages.gz
- 22f43b2595411191544c8f7c069f2cf6c9db0a65e90a28a9ff3bb487e6ecedce2f2d4a3bdce246b0c4533724943da97a39cc52d22755236ec25830f9426c9b9f             4388 main/binary-amd64/Packages
- f2d2d5c65f64c33e0aec42a02ad583395f8c412d95c7513411338059cd193e197b500cb5c5d2139546bfdbe4dec5f72edee9b7f39b70369db804fde589c0d46d             1804 main/binary-amd64/Packages.gz
+ 454ff363ad4ad4880616e8fa459973b287fd6c0c9f3775372dfc40937ec425c7ec277fa8a3833c6fbff8ff45ded9e7d9a931f0e4b63605368f2178dd23b0d5df             2837 main/binary-all/Packages
+ 7f92af096525cf409be4b01e679c596708dab8255abe639ab271fbe67cc1b3036cfaa9a964330b0250bbf1f7dbf3d56f4fa6cfa6af48de4c071e7d957b776944             1237 main/binary-all/Packages.gz
+ 159ac8d308b4dfe4d6f4302eee54018530e48be8109bb76282361b063b121a9b409dcdd53ebfdd7d201fecf3c933b2de9913090a777bf8d1ea3e1ee7e8498926             4393 main/binary-amd64/Packages
+ 7dcc86227f1c6249f7ada191c03a77cb8d48617569d70a89eff41d6475a6d4a2157cac29ab41050fe5c91b479bbfb26d446a1be4d4d465c35ad7b2aa4438b7e8             1810 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCax1aOQAKCRCg1v92XoQj
-ZZwuAP9Mb2ucF1lmPWm58uUEjPeYM2OkMcBijNNYO+2GG7Vm6wEAq83dJxqE++VR
-IFdySit/vJJr9e2GHCYg3Swz+S676Aw=
-=pl/S
+iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCax1tdQAKCRCg1v92XoQj
+ZZznAP9cwdzwrrVN/7LvlEbu8Fe2Z+Kcgz7Z2YNTpoIq6a80FQEAqeXx1HAHEJuo
+eremVbYEMP2xay25QpBssEQ6yHIEhg4=
+=qAP4
 -----END PGP SIGNATURE-----
