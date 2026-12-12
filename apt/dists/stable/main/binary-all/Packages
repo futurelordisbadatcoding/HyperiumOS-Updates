@@ -1,67 +1,67 @@
 Package: hyperiumos-branding
 Architecture: all
-Version: 1.0.43
+Version: 1.0.44
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
 Installed-Size: 6436
-Filename: pool/main/hyperiumos-branding_1.0.43_all.deb
-Size: 4558142
-MD5sum: 4ca3def7975fee420a3d4c2500ef89b6
-SHA1: 3967712fd8f059bca5507c0d18708aabac5e61fd
-SHA256: e2356737361f0ea985fba2afaadc7aa071ac102b1c087304e9fbf798fce68968
-SHA512: 3defe71b93bbc5071a00397d9b07bfe1de1ceae09a6b3e12e2c7a2edbddda6230d11b04209fb44f4de9002d2ab68e987435a585222e3926abec6fcf4b41dadd0
+Filename: pool/main/hyperiumos-branding_1.0.44_all.deb
+Size: 4558088
+MD5sum: 31283ceb96e7c23a4bda920f51e3f6ce
+SHA1: 40be6fa61d05285f93dad8b7b14a4edf5b41181f
+SHA256: 3ea2e44bbe9968e77c2f4c5fdb12e48dcd246d986fd54f0b6291c6ae471baa49
+SHA512: 496540d862dd2378049e9cc2fc2e4f08cefae55214fbb9949208259d1744dfec8831a69a3ddaac9d1b8c253aa096167219e3aefa89a8a4dee4bc561e15fffa9e
 Description: HyperiumOS monochrome branding, wallpapers, themes, and System Guard assets
  Built directly from the HyperiumOS repository.
 
 Package: hyperiumos-store
 Architecture: all
-Version: 1.0.43
+Version: 1.0.44
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
 Installed-Size: 156
 Depends: python3, python3-gi, gir1.2-gtk-4.0, pkexec, apt, flatpak
-Filename: pool/main/hyperiumos-store_1.0.43_all.deb
-Size: 15788
-MD5sum: 3f974bedeb51e8490a671a4ac6504c18
-SHA1: 5b14901491daf8991afbb4343bdfa4d1981d02db
-SHA256: 38d702ec9492f2f7808d8c61d180414fc52beaa0712ef74314111335629a7f56
-SHA512: 0f2d369da7f3d9585ced002daaf06e36e2afc3772cfb6cb2db4c1441c40bb1e569137c82b63a1bba2c5d20775deafd345033c153f59d2acd1a7d3cd5df40edfc
+Filename: pool/main/hyperiumos-store_1.0.44_all.deb
+Size: 15786
+MD5sum: a0d75e9e8f373edd9eaef0aa310ad2ba
+SHA1: 4742b219b53d6a2b1445d60e6d61dedaa42f2438
+SHA256: d08876705fb21e9442dcce075dbbb43b7d401aeb3315dcb5e77c6195059e9626
+SHA512: d7224e4b5b5b259afd56780253c98c409df7abc53948fd7cc1da24ffd57ea7731a0906da6ea0d8869a3ae0694279b384f49d829a6c4cb9ba4dfbbdb4fbf8a086
 Description: HyperiumOS App Store marketplace and manual .deb package installer
  Built directly from the HyperiumOS repository.
 
 Package: hyperiumos-sysmon
 Architecture: all
-Version: 1.0.43
+Version: 1.0.44
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
 Installed-Size: 28
 Depends: gnome-shell
-Filename: pool/main/hyperiumos-sysmon_1.0.43_all.deb
-Size: 1386
-MD5sum: e63af216096bd2eb368d443cdc660fab
-SHA1: 933143bc607ac756db0944098e3cfbfcda5e17f1
-SHA256: caf029deb603c5ba2a64f10c671863f0a1cbd646470a56e2ae357897bb758d4f
-SHA512: 6113e592dd6e91ce85ab2aa19b5d2dce0ae2615618fd5993593d9e28218b756d8d75305947d1b012227684329e92ba876ec8fc74353b29e56637a94ad2051351
+Filename: pool/main/hyperiumos-sysmon_1.0.44_all.deb
+Size: 1384
+MD5sum: f63fbd6c6b85573d2d46ddbab5c021a7
+SHA1: b9cf7c430ccc610cad711bc6b8bf39c677177b62
+SHA256: 74a15d725e23fd2302f24544a3f6dfac0f7e1f497c2692c23267b9be4ab84340
+SHA512: 3d2e212f0b5eef078921c2af613588daa459cd020d0686664cb094c5f8cd5ab344080c5a22f5971a8319feb72c6f7a2574a1254cdfa783f46dd46fc150c9533e
 Description: HyperiumOS GNOME top-bar defaults (restores stock GNOME clock/calendar)
  Built directly from the HyperiumOS repository.
 
 Package: hyperiumos-updater
 Architecture: all
-Version: 1.0.43
+Version: 1.0.44
 Priority: optional
 Section: admin
 Maintainer: HyperiumOS Workspace <updates@hyperiumos.local>
 Installed-Size: 376
 Depends: python3, python3-gi, gir1.2-gtk-4.0, ca-certificates, pkexec
-Filename: pool/main/hyperiumos-updater_1.0.43_all.deb
-Size: 34074
-MD5sum: d80e37ab892d5d20b66e4e99cc1612dc
-SHA1: 3f90a668ece4d98a786dc7e5e720528783c2efd9
-SHA256: 36b1362e79bb55f4d29f1bf9870c1d4dda5ceaa0d99c0b56030aafc398bfc395
-SHA512: f3e6b332452a2d91bf2cd1f17892c8981f63008446509fd02b261ca03a3eaf074142560c28150cfff8e0409854674552340a5250a2871b3078e2670d9964058d
+Filename: pool/main/hyperiumos-updater_1.0.44_all.deb
+Size: 34066
+MD5sum: 72fd7246caf4fb9fe911b51229b16023
+SHA1: 79bc16ce34f08cc5eab80fa645e32b2e3ba7f948
+SHA256: 2b1891f208971a5e839e75f566dd4fb974845ce8c0771c5b1a2831daad9ac548
+SHA512: ccc874d46513cef394e1f33e31bae6bfee0cd9bb86ac4d932552dcdf321e1fb73d67ac66a5c7a2f07d0ab72e990c7584a63066dd65923797ad43523b5d7a73ad
 Description: HyperiumOS monochrome GTK4 System Updater and System Guard
  Built directly from the HyperiumOS repository.
 
