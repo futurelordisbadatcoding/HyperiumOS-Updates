@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.42",
+  "version": "1.0.43",
   "channel": "stable",
-  "published_at": "2026-12-12T15:51:17+00:00",
-  "notes": "jarvis: auto-install hermes-agent, support LAN/remote gateways, and stream backend health",
+  "published_at": "2026-12-12T15:59:29+00:00",
+  "notes": "jarvis: install Piper neural human voice (en_US-lessac-medium) and ffmpeg during update",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.42",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.42_all.deb",
-      "size": 4558184,
-      "sha256": "288c196f80e0a6af5fa2f500d9f7d634cb8b11698724a3ec8ce20e65b96ab8af"
+      "version": "1.0.43",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.43_all.deb",
+      "size": 4558142,
+      "sha256": "e2356737361f0ea985fba2afaadc7aa071ac102b1c087304e9fbf798fce68968"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.42",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.42_amd64.deb",
-      "size": 2060272,
-      "sha256": "4e844ed7721743ee938f30c170b0ce68dc16590482023f539987cea2c0b9de5d"
+      "version": "1.0.43",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.43_amd64.deb",
+      "size": 2061326,
+      "sha256": "1aa950496af2aaf6f1aa1bef040cb9763803f55041876cd4f835b9797ea33e95"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.42",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.42_all.deb",
-      "size": 15792,
-      "sha256": "7c86fa907964d9b2b13dd315a236b981f3f0325c3611f38967b3b56b9a441fd5"
+      "version": "1.0.43",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.43_all.deb",
+      "size": 15788,
+      "sha256": "38d702ec9492f2f7808d8c61d180414fc52beaa0712ef74314111335629a7f56"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.42",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.42_all.deb",
+      "version": "1.0.43",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.43_all.deb",
       "size": 1386,
-      "sha256": "124a4e0b828b7ca7730f18709891e24e9e23fa021b565211edf7c39d8fc61fed"
+      "sha256": "caf029deb603c5ba2a64f10c671863f0a1cbd646470a56e2ae357897bb758d4f"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.42",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.42_amd64.deb",
-      "size": 416262,
-      "sha256": "5a31e41a3a855c8deb8d9117b06d7bd541bff0af3d88087e65d12e30ff9879a1"
+      "version": "1.0.43",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.43_amd64.deb",
+      "size": 416110,
+      "sha256": "2293c8e40495b5ef5268726cd78e5724e3f00904d7e7400fa518d5b78b8b4787"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.42",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.42_all.deb",
-      "size": 34064,
-      "sha256": "da8232f3aa111c38e51d5ab57e8e1e717538260507b1d48f833800384d0f6454"
+      "version": "1.0.43",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.43_all.deb",
+      "size": 34074,
+      "sha256": "36b1362e79bb55f4d29f1bf9870c1d4dda5ceaa0d99c0b56030aafc398bfc395"
     }
   ]
 }
