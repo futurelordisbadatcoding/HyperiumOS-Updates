@@ -34,7 +34,7 @@ chmod 0644 /etc/apt/sources.list.d/hyperiumos.list
 
 export DEBIAN_FRONTEND=noninteractive
 apt-get -o Acquire::http::No-Cache=true -o Acquire::https::No-Cache=true update
-apt-get install -y hyperiumos-updater hyperiumos-sysmon hyperiumos-branding hyperiumos-task-manager hyperiumos-store
+apt-get install -y hyperiumos-updater hyperiumos-sysmon hyperiumos-branding hyperiumos-task-manager hyperiumos-store hyperiumos-jarvis
 
 if command -v systemctl >/dev/null 2>&1; then
     systemctl daemon-reload || true
