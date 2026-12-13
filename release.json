@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "channel": "stable",
-  "published_at": "2026-12-12T16:11:46+00:00",
-  "notes": "jarvis: fix second wake-word listening in follow-up mode and prevent VAD noise-floor lockout",
+  "published_at": "2026-12-13T12:30:54+00:00",
+  "notes": "dock: add 4-position dock manager (top, bottom, left, right), top-bar clearance, UI, and jarvis tool",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.44",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.44_all.deb",
-      "size": 4558088,
-      "sha256": "3ea2e44bbe9968e77c2f4c5fdb12e48dcd246d986fd54f0b6291c6ae471baa49"
+      "version": "1.0.45",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.45_all.deb",
+      "size": 4558362,
+      "sha256": "945815912a0e7ab29bc73a19f2be7da427b56e5ab238f4907f2bbf5f0b09963c"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.44",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.44_amd64.deb",
-      "size": 2063746,
-      "sha256": "b6029a9a137a5d84d38fe65a5e596f096efc4ded25471127690351f58c820312"
+      "version": "1.0.45",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.45_amd64.deb",
+      "size": 2065352,
+      "sha256": "22399c36ac3582f38239b6919f9fc7b1955769f7d13a0e08a1d113342ccb02d6"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.44",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.44_all.deb",
-      "size": 15786,
-      "sha256": "d08876705fb21e9442dcce075dbbb43b7d401aeb3315dcb5e77c6195059e9626"
+      "version": "1.0.45",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.45_all.deb",
+      "size": 15782,
+      "sha256": "9ed5452f139a4ba9194324032d00ba63ccddaa0ba47910d810e5011b260b8c45"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.44",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.44_all.deb",
-      "size": 1384,
-      "sha256": "74a15d725e23fd2302f24544a3f6dfac0f7e1f497c2692c23267b9be4ab84340"
+      "version": "1.0.45",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.45_all.deb",
+      "size": 10842,
+      "sha256": "3eab71e3173b6bce67254a4f8dd7e5f37eb233919ce7e6d693205ecebaeefee6"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.44",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.44_amd64.deb",
+      "version": "1.0.45",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.45_amd64.deb",
       "size": 416106,
-      "sha256": "87aad8b19bcefa65efb84ff11d7d46c6a12ce43e0eb77227bd5e7a8814936ee3"
+      "sha256": "f1bcb173ad1985cc8d130a3bcf3e70cf0eb9bbbe22b34eaf70e96c1030a180e2"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.44",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.44_all.deb",
-      "size": 34066,
-      "sha256": "2b1891f208971a5e839e75f566dd4fb974845ce8c0771c5b1a2831daad9ac548"
+      "version": "1.0.45",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.45_all.deb",
+      "size": 34102,
+      "sha256": "40af8a198e6cfa2367f24b9de56014aba464c8a1e7b9d032c4a3775d8a372f0f"
     }
   ]
 }
