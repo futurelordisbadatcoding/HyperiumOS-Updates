@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.51",
+  "version": "1.0.52",
   "channel": "stable",
-  "published_at": "2026-12-17T05:20:04+00:00",
-  "notes": "wine: add compatibility pack, zombie reaping, handler-routed shortcuts, and native Linux fallback",
+  "published_at": "2026-12-17T08:57:33+00:00",
+  "notes": "wine: make Windows app opening universal across formats, shortcuts, prefixes, and fallbacks",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.51",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.51_all.deb",
-      "size": 4584584,
-      "sha256": "002cec17c61581a683afb8e3371da94f148efc79f6ea32e2500fe9f6367aef33"
+      "version": "1.0.52",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.52_all.deb",
+      "size": 4592010,
+      "sha256": "13d5cd065a61337142f49293a1b3b8f8e53130ae2082b774dcdc7743fe49b17c"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.51",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.51_amd64.deb",
-      "size": 2082018,
-      "sha256": "2312164419ae8faf4132ae31b828160977f123a2fbf3a59f8ee9a3b09a78544e"
+      "version": "1.0.52",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.52_amd64.deb",
+      "size": 2082106,
+      "sha256": "0cb13483a28a787a8d7871f2e7569f1aefdf4bcf760889ab71dae1dd9fa2f577"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.51",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.51_all.deb",
-      "size": 17394,
-      "sha256": "bb179934d81ecc4de7efc80285fbca3d0959ca0bc4bd99bbd085230e615d581f"
+      "version": "1.0.52",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.52_all.deb",
+      "size": 17752,
+      "sha256": "42ebdc5c1ab84ca2cba0557723b318277b4c7c5cc75f7dcf743c7a4114e66ad3"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.51",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.51_all.deb",
-      "size": 10916,
-      "sha256": "5d9e3177aaea5c92220960efdf37cec2a572fc5e526ed0e1dce5435afd80cefd"
+      "version": "1.0.52",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.52_all.deb",
+      "size": 10914,
+      "sha256": "fc36d67bd13f793cd7d2bb82a3b0b978e1b9399b8dbd2cca1241c30ac1a9a035"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.51",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.51_amd64.deb",
-      "size": 416102,
-      "sha256": "87337fe160beed8a239b91eea1a4cac58e1ce4f9e30651a9e64fda0b3db366c0"
+      "version": "1.0.52",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.52_amd64.deb",
+      "size": 416108,
+      "sha256": "ce4ff6e499d3bbca46c39dddf936b1ddcdbc031ca734cb3b2f5329882afd57ea"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.51",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.51_all.deb",
-      "size": 34072,
-      "sha256": "ef4b25033fbe5e52485015b27c71607cffe71d36391f062de9c85ca6ec3b316f"
+      "version": "1.0.52",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.52_all.deb",
+      "size": 34070,
+      "sha256": "19db584900e9e68be7af8ec42a354cafa123a6b0bff3510160e602341e46adb1"
     }
   ]
 }
