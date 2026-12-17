@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.48",
+  "version": "1.0.49",
   "channel": "stable",
-  "published_at": "2026-12-17T02:18:08+00:00",
-  "notes": "wine+store: detect .NET 4.8 crashes, install native .NET, and add Windows app uninstaller to App Store",
+  "published_at": "2026-12-17T02:25:42+00:00",
+  "notes": "wine+store: fix winetricks stdout capture and remove duplicate query_installed_wine",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.48",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.48_all.deb",
-      "size": 4581682,
-      "sha256": "f4dadbdbd12d8bb6b011c4188ff2208b61af00454079684c2fa5a97a9f94ad31"
+      "version": "1.0.49",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.49_all.deb",
+      "size": 4580610,
+      "sha256": "f74cf78dbd0646bc253fa5565f07ab27c29b105e6a6da076e17aa6932402e6cc"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.48",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.48_amd64.deb",
-      "size": 2082056,
-      "sha256": "b18ea1b46cf564b882a7ce5c41f3efb2ce2976b7a8708dafcb7a788bfece1094"
+      "version": "1.0.49",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.49_amd64.deb",
+      "size": 2082000,
+      "sha256": "b1dfd09e1373fe9f7f0d650dbe72ac1f472d199d8fc0b69e5ec3b72570edeb6c"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.48",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.48_all.deb",
-      "size": 17308,
-      "sha256": "51492766dfc857d8f309bddb4f15d4134a3d292c8db48e4072a253d601a7300f"
+      "version": "1.0.49",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.49_all.deb",
+      "size": 17302,
+      "sha256": "72e769b4958018a6ded64d18cbb6131d7e7718c893219bec99c3c09aa21a2209"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.48",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.48_all.deb",
-      "size": 10918,
-      "sha256": "330e06d872b8831a7e45b87eedef30e70625754a305952726c1a87aebd68b55d"
+      "version": "1.0.49",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.49_all.deb",
+      "size": 10916,
+      "sha256": "3719dbd23692391599a6cf5e8b8e44f7157025fb59c3139a290753b6defd6287"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.48",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.48_amd64.deb",
-      "size": 416100,
-      "sha256": "60489a0862edd6844f11e7262823b1b8248d52fc470fe3d3a9149b41dc354fa2"
+      "version": "1.0.49",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.49_amd64.deb",
+      "size": 416098,
+      "sha256": "0cc5dfa15a4c07e6702ede618ea52c843133bf5fe619e0679889cfa34ab1d23e"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.48",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.48_all.deb",
-      "size": 34080,
-      "sha256": "c19cecbc0cab20e5883da82c98ba728a026cd23b21efc59a4d914dc823825602"
+      "version": "1.0.49",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.49_all.deb",
+      "size": 34074,
+      "sha256": "aa5aaf39759511b00ad0f51773fc89597185807f95aab3070817fe974eee5e14"
     }
   ]
 }
