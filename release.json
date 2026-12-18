@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "channel": "stable",
-  "published_at": "2026-12-18T07:51:36+00:00",
-  "notes": "perf(memory): lazy-load and idle-unload Jarvis STT/Hermes, set THP madvise, and tune zram/journald",
+  "published_at": "2026-12-18T08:16:42+00:00",
+  "notes": "perf(jarvis): run always-on VAD and wake-word stream natively in Rust via sherpa-onnx C API",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.54",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.54_all.deb",
-      "size": 4592194,
-      "sha256": "8c198ea5b83f23ccdc08c8484daebddeaed1a81e09e3dbec53a473978d2c0ba5"
+      "version": "1.0.55",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.55_all.deb",
+      "size": 4592104,
+      "sha256": "d63767cb8c14bd25a643ca02cd0afc8a1ce87745e8e06537b053351671d26431"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.54",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.54_amd64.deb",
-      "size": 2104432,
-      "sha256": "3e7ce6e145261311b720bc2d458cb74e69dabbc0edee950c58d72ad8b2ab0ef5"
+      "version": "1.0.55",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.55_amd64.deb",
+      "size": 2114924,
+      "sha256": "a19fa47c31a3d961bb13a32102492c14b699db37f8a6907b69944e211bfe98df"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.54",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.54_all.deb",
-      "size": 17746,
-      "sha256": "b5f079aff4d175fed246b93d591e2b2e76965f960a8cf1864b190d929b9fc381"
+      "version": "1.0.55",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.55_all.deb",
+      "size": 17748,
+      "sha256": "cac075163607a9452afc0e5e7d7cc48a198018cc1d5c6c141a6b03547e096048"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.54",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.54_all.deb",
-      "size": 18764,
-      "sha256": "6e1daee565d2e8d96879ef4b6a656b7f28e64d6754d03c603860790074a0e978"
+      "version": "1.0.55",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.55_all.deb",
+      "size": 18766,
+      "sha256": "702c31cfb2f98789e32e3d4023122bdd4152a82ccb382505da42996b55936a80"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.54",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.54_amd64.deb",
-      "size": 416108,
-      "sha256": "420109972c120ee4dbfce183c6d7ef6ff1cabac27bc73c85a1a44c9a4009093b"
+      "version": "1.0.55",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.55_amd64.deb",
+      "size": 416100,
+      "sha256": "93c701138e216d3e1dc87c89fe01ddf5760cfecad13191547ac03d6dc6498925"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.54",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.54_all.deb",
-      "size": 34076,
-      "sha256": "aed926d3592c3851baf7260fbfc4129c0cd6bb0ae48f6b751e2f5bd9200c7d76"
+      "version": "1.0.55",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.55_all.deb",
+      "size": 34070,
+      "sha256": "3d94a56f8eec5d4b7b70f8cefbb35af0675eb04e9fb633f7b1431bbcb35acf27"
     }
   ]
 }
