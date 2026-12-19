@@ -1,53 +1,53 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.57",
+  "version": "1.0.58",
   "channel": "stable",
-  "published_at": "2026-12-19T16:31:54+00:00",
-  "notes": "fix(graphics): disable Intel i915 PSR/FBC and Mesa Gen12 CCS, add adwaita-icon-theme-legacy, and fix shell CSS shadows",
+  "published_at": "2026-12-19T16:51:55+00:00",
+  "notes": "fix(updater): close parent pipe write-ends after spawn in run_cmd_streamed",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.57",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.57_amd64.deb",
-      "size": 4847534,
-      "sha256": "d1558488135f21c5cca90b345f9deeaf26cf6bdc686212fc9ec0c29295bfbaae"
+      "version": "1.0.58",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.58_amd64.deb",
+      "size": 4847578,
+      "sha256": "5df47779a406d70491235a3fdc5bca4eba8f2759121baa9092bc6bf2e52dbc62"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.57",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.57_amd64.deb",
-      "size": 2115366,
-      "sha256": "bd1fce7c7c4edb6fe37f9c8b80c496d311006153f3f5c20e4c9d281d5f96bae5"
+      "version": "1.0.58",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.58_amd64.deb",
+      "size": 2115362,
+      "sha256": "52fd6bd3a13989fb2826d32e416da007779cc67d7d7bdb224331fbaa192aaaf7"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.57",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.57_amd64.deb",
-      "size": 267800,
-      "sha256": "1b524b757b959a3a9e6d9767208f0a2d5a8556b802589324f07edecce138be80"
+      "version": "1.0.58",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.58_amd64.deb",
+      "size": 267788,
+      "sha256": "605852913a38ce8031b43313e26846ff273bf153fa6f8eef90205a4ef1e04f8e"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.57",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.57_amd64.deb",
-      "size": 231986,
-      "sha256": "48e4695aa9956d6bd52edb0ddff7005fbd939b054008dddbf7e4e0bd3c8d3221"
+      "version": "1.0.58",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.58_amd64.deb",
+      "size": 231988,
+      "sha256": "5c2060af21b3d67d0a29fee959789de53b8bfac76b22df26cd3cd030a95e2c24"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.57",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.57_amd64.deb",
-      "size": 416098,
-      "sha256": "4933e12876bb178d98fb72dd2425405f6bb68aff29854b565997834978eed297"
+      "version": "1.0.58",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.58_amd64.deb",
+      "size": 416100,
+      "sha256": "d1179412b2049423b30af1c97eb601f492189c0ce458f463fd78c04236117f4f"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.57",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.57_amd64.deb",
-      "size": 442848,
-      "sha256": "a903a74613b9df2b179eb19ffa9b117196284fd3e9c9b75e0f97d9b1794fd57c"
+      "version": "1.0.58",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.58_amd64.deb",
+      "size": 443046,
+      "sha256": "c892970cd85100b3c4306c2b1579c3fdd767a58c00df2b11234822cc4319310c"
     }
   ]
 }
