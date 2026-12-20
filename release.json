@@ -1,60 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.65",
+  "version": "1.0.66",
   "channel": "stable",
-  "published_at": "2026-12-20T15:34:07+00:00",
-  "notes": "fix(drop): remove hotspot mode, fix IPC socket hijack, and power BT adapter when visible",
+  "published_at": "2026-12-20T16:01:06+00:00",
+  "notes": "feat(drop): integrate owly AWDL AirDrop radio and receiving into Control Center",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.65_amd64.deb",
-      "size": 4851702,
-      "sha256": "5fb9e698b8650ea5d9c069e62aa485168abd6a4cc93ed3b578bdc368016c6fdf"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.66_amd64.deb",
+      "size": 4851650,
+      "sha256": "0f0caab9cdd1a6f5de846283a4daa4616a5aad1d00220ea5269f891a89695394"
     },
     {
       "name": "hyperiumos-drop",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-drop_1.0.65_amd64.deb",
-      "size": 655164,
-      "sha256": "c9c3ee075cd8427eae286839fc801462e43fbbf4cb83fe6edb9368c2dbfc4da4"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.66_amd64.deb",
+      "size": 688364,
+      "sha256": "2e4e348bb0b32e05eae627a9470dac0010f148b3ee02e45296b2825b82680974"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.65_amd64.deb",
-      "size": 2115534,
-      "sha256": "7f5813a940c9bfbe993ba3fd36640a7eb60f7516ee705531771400d173555323"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.66_amd64.deb",
+      "size": 2115588,
+      "sha256": "58677826aabb3ca6ba729dca40cceeb8caac70a03a65b731e2735b9201e76785"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.65_amd64.deb",
-      "size": 267796,
-      "sha256": "5c6f624a86bc0250d865dbddf9190ca87d38d1c7579db2bcc3dec6ad7e90142c"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.66_amd64.deb",
+      "size": 267802,
+      "sha256": "a4a18935e4b0211aa60cec79b3ae8fa52d0e6ab6b8228464c51162175902fc0a"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.65_amd64.deb",
-      "size": 231992,
-      "sha256": "91f526f516eba2d9c8d638a844c67a7facc32b1afc92f3d2b8e4816e2b1c7bd3"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.66_amd64.deb",
+      "size": 231970,
+      "sha256": "978c3a23b0dc7bd3cc23c3a18ec91f977c0e5604f7bdf1ac2d575cdd098634ec"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.65_amd64.deb",
-      "size": 416098,
-      "sha256": "c4e09dd2f53b7db8f76f82d50c401687bc4b42e61ca6058ada3b63b783fdfc69"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.66_amd64.deb",
+      "size": 416108,
+      "sha256": "932019f383eb19dadb379efe8747df6ef2d6c82aaaad50bfb4060eb933d91fea"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.65",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.65_amd64.deb",
-      "size": 443040,
-      "sha256": "2fd7aa93601781688e4580d754d45ae5d6a401b801ffd9eb387742241189c8a4"
+      "version": "1.0.66",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.66_amd64.deb",
+      "size": 443048,
+      "sha256": "a5e7c0de64e14523abc01e2ee87137a3a28635cd806ab06a0eb76d6ab6057edb"
     }
   ]
 }
