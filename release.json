@@ -1,60 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.62",
+  "version": "1.0.63",
   "channel": "stable",
-  "published_at": "2026-12-20T09:38:53+00:00",
-  "notes": "fix(wine): make Windows app and installer opening universal and reliable",
+  "published_at": "2026-12-20T10:00:50+00:00",
+  "notes": "feat(drop): replace QR with offline Bluetooth Quick Share, OBEX, AirDrop, and Hotspot",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.62_amd64.deb",
-      "size": 4850094,
-      "sha256": "91c3414fa98bdc924378ac4be3f5e66ed35e000d9e76b85fcd2b43abf8baae09"
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.63_amd64.deb",
+      "size": 4850096,
+      "sha256": "fb4eb104470160096f0cbcf60c85a63b912bf5253e67167734573e380aa0904d"
     },
     {
       "name": "hyperiumos-drop",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-drop_1.0.62_amd64.deb",
-      "size": 502078,
-      "sha256": "c7bd419bd0251fb8cae2a98a325a150718b0c6875cf3515cba38115dce669e2b"
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.63_amd64.deb",
+      "size": 667896,
+      "sha256": "9ad369bd5ef36f17af5817d90e4b4c996cfcc49a133300cf4d00b1f98eb1e9bb"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.62_amd64.deb",
-      "size": 2115596,
-      "sha256": "f0cf16356044fb1523a02d9094c39ec65f0748f9cf1307dff2dd7411775b2ba6"
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.63_amd64.deb",
+      "size": 2115590,
+      "sha256": "0d983015010e43740b14dc29791a25afc804995475c803182c3b5531da3fbcf2"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.62_amd64.deb",
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.63_amd64.deb",
       "size": 267794,
-      "sha256": "767a7a05230c9ef4e7b0dcbe335b447a7f211cdcc14def164640015a467adb63"
+      "sha256": "1a88559d29c7e8629f2edd0c7e23118b2201ce47cb79279b314643cb17fc7080"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.62_amd64.deb",
-      "size": 231964,
-      "sha256": "d809496deaa1b1ba60382d0343b10d0acc8e84a86c5d8456e3e45a174b0721c9"
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.63_amd64.deb",
+      "size": 231986,
+      "sha256": "2b78e319572882a3a3ab79cd4dabb7adcbcd0aeafd2bda39f1b7639ea35826b0"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.62_amd64.deb",
-      "size": 416088,
-      "sha256": "918adb4ec19ef31861531413b46d90ef3aa03b2a0ff842399a6194502969a0ad"
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.63_amd64.deb",
+      "size": 416106,
+      "sha256": "aa196806927bb96cd96e21f362cc909acc8624d4febab308c869a1c61de45f53"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.62",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.62_amd64.deb",
-      "size": 443040,
-      "sha256": "9138480d8a9ff2738ffbb24c24feaae6ce01ea2335f913be5b1e3a29c6793b04"
+      "version": "1.0.63",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.63_amd64.deb",
+      "size": 443048,
+      "sha256": "476a2ed3147e3d5f2d0fe328b30847fe1f5318f59c4a1375baab284422b30dec"
     }
   ]
 }

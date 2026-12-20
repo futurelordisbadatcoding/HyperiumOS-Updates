@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sun, 20 Dec 2026 09:38:53 +0000
+Date: Sun, 20 Dec 2026 10:00:50 +0000
 Description: HyperiumOS Workspace APT Repository
 Label: HyperiumOS
 Origin: HyperiumOS
@@ -12,27 +12,27 @@ Suite: stable
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e                0 main/binary-all/Packages
  4a4dd3598707603b3f76a2378a4504aa               20 main/binary-all/Packages.gz
- b9586dc065db5f1b060efa100cd2552d             5700 main/binary-amd64/Packages
- a4b740408e6c815adc7fbc1deb429d1d             2260 main/binary-amd64/Packages.gz
+ 8b9ec900edfdd891a851fa93da2ba835             5740 main/binary-amd64/Packages
+ f019f5fd3dbdc72b22e47e21dcff1545             2274 main/binary-amd64/Packages.gz
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-all/Packages
  a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-all/Packages.gz
- aa5fd51858d6a5a29c9d3c48ec0da9ef1c728b54             5700 main/binary-amd64/Packages
- bca45cc8273f25a39582b23339c1b44d651dbbff             2260 main/binary-amd64/Packages.gz
+ 1c3bf9645ffd1980a70c1be7cba4448743f11780             5740 main/binary-amd64/Packages
+ 81a9649c6b5e35348fecf3efdea1938799e21a0d             2274 main/binary-amd64/Packages.gz
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-all/Packages
  f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-all/Packages.gz
- 77af94165c9069594467357fa8ff1ccf20d375547f7b3a5aa7a8c1eb447e52bb             5700 main/binary-amd64/Packages
- 4b796c246b5685167384cf4cd0d3a05f536283640800a45c61f47b795ca00bfa             2260 main/binary-amd64/Packages.gz
+ 0a1f90fa97f6a0a56ae332c9d1bd5cfcc8ece915573b1991faa1550c18568904             5740 main/binary-amd64/Packages
+ d8923a8f099b30966d791120ce008c0ba2ed91cd655ecc1c2a8f3ee4cf912e63             2274 main/binary-amd64/Packages.gz
 SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-all/Packages
  1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-all/Packages.gz
- ae7d94c94fb3fc9374ec5f0e0c498a0ed0bd20256ad75d31e215953084713f440297a797521774b80d9774b6485807290c73e940ff71bff3cde7eb8e76026929             5700 main/binary-amd64/Packages
- 8368d8fafae3611fca6e651b50564a8740e6e3567e5983f4be83921d5576ecee21649ebcb109777f7637c579de13008dee43bf8ec965e8caec6c2892d07f5739             2260 main/binary-amd64/Packages.gz
+ a20e7f50f65ba8eb93f43c3146da9bd7db5b751180f332a37f8ef345d5155d4e98de800632df714b81cbe22a9a748cbfd6efc9c9163c6c3f36bc35067e07ec6e             5740 main/binary-amd64/Packages
+ 37389ae6129231956e0d00f816917af0b9914d52b63c858c3ab116f9a570320304d5d3bf17f4b966bb8b41d0ee7376ba919806117eefdc211a54d5b1d4fa304a             2274 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCayeiLQAKCRCg1v92XoQj
-ZTeSAQCf/M9aMyetnAeKZ85t2AsXcNneh+lA9ZEgPnqKNdIMyQEA4q5Kan6YY+Dq
-oRcoLVSpATo/AHW79XhTqlP97C+HmAE=
-=8psO
+iHUEARYKAB0WIQQaBOwM95oHe9/BPpSg1v92XoQjZQUCayenUgAKCRCg1v92XoQj
+ZWS4AQDnydqKz3JDDiYJJBQ/XUmF4IqmO0vuNj3YS/9mAF3r2AEA17PzjRtyiRxH
+6gV3WExUqkHckOqdnPMWTyGnMCU7Qg4=
+=+bfu
 -----END PGP SIGNATURE-----
