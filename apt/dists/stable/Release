@@ -1,7 +1,7 @@
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sun, 20 Dec 2026 10:00:50 +0000
+Date: Sun, 20 Dec 2026 10:33:06 +0000
 Description: HyperiumOS Workspace APT Repository
 Label: HyperiumOS
 Origin: HyperiumOS
@@ -9,20 +9,20 @@ Suite: stable
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e                0 main/binary-all/Packages
  4a4dd3598707603b3f76a2378a4504aa               20 main/binary-all/Packages.gz
- 8b9ec900edfdd891a851fa93da2ba835             5740 main/binary-amd64/Packages
- f019f5fd3dbdc72b22e47e21dcff1545             2274 main/binary-amd64/Packages.gz
+ 2505217df669d387dfc5da71fd0da892             5757 main/binary-amd64/Packages
+ 3f9be0c8b311a77658e244a58fd45e0b             2278 main/binary-amd64/Packages.gz
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-all/Packages
  a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-all/Packages.gz
- 1c3bf9645ffd1980a70c1be7cba4448743f11780             5740 main/binary-amd64/Packages
- 81a9649c6b5e35348fecf3efdea1938799e21a0d             2274 main/binary-amd64/Packages.gz
+ a421ed9b8f6bd3f20d0697bf9949891dfb93e41f             5757 main/binary-amd64/Packages
+ 4a5402cd8ae578e4f5fc051e6102d29608557ad9             2278 main/binary-amd64/Packages.gz
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-all/Packages
  f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-all/Packages.gz
- 0a1f90fa97f6a0a56ae332c9d1bd5cfcc8ece915573b1991faa1550c18568904             5740 main/binary-amd64/Packages
- d8923a8f099b30966d791120ce008c0ba2ed91cd655ecc1c2a8f3ee4cf912e63             2274 main/binary-amd64/Packages.gz
+ 02dd86ced5221be96258901ca7ecb71dfa5bd2eea2dff4009ae07d2e6b9fba29             5757 main/binary-amd64/Packages
+ bc948c7cb1706a690f5adfb3ef74d6ba726d6e3b87270a5bcb0c6566befeccf4             2278 main/binary-amd64/Packages.gz
 SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-all/Packages
  1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-all/Packages.gz
- a20e7f50f65ba8eb93f43c3146da9bd7db5b751180f332a37f8ef345d5155d4e98de800632df714b81cbe22a9a748cbfd6efc9c9163c6c3f36bc35067e07ec6e             5740 main/binary-amd64/Packages
- 37389ae6129231956e0d00f816917af0b9914d52b63c858c3ab116f9a570320304d5d3bf17f4b966bb8b41d0ee7376ba919806117eefdc211a54d5b1d4fa304a             2274 main/binary-amd64/Packages.gz
+ 5af5adea5f97ab6ce8a1d230fc4ed03f4167d020b101946f4923e7272171f836764b21555d949104aa9669ec18389361fa4eeeb87d265aea4f07d4690d7c4ff6             5757 main/binary-amd64/Packages
+ e67c0486291f7ebb70604a901369f3fa7c65ebb020c8b5c5b266bc0d78b09283598e6f129016c243dc555ffaf7ab260c26d88d8fdfa5c401139f2f4ee633d1d0             2278 main/binary-amd64/Packages.gz
