@@ -1,53 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.59",
+  "version": "1.0.60",
   "channel": "stable",
-  "published_at": "2026-12-20T08:42:47+00:00",
-  "notes": "fix(bluetooth): disable Handsfree HFP/HSP profiles and headset autoswitch in WirePlumber",
+  "published_at": "2026-12-20T09:12:15+00:00",
+  "notes": "Add HyperiumOS Drop in Rust with Control Center & Settings widgets",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.59",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.59_amd64.deb",
-      "size": 4848272,
-      "sha256": "9da70c229702bf4dccbb80f004d09b0a724618381bc025e9c0403e09dee49f13"
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.60_amd64.deb",
+      "size": 4848202,
+      "sha256": "62aad92cbd6b1deea2c9b255dd2a0910d011031485db99c7183cd3403508ca63"
+    },
+    {
+      "name": "hyperiumos-drop",
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.60_amd64.deb",
+      "size": 501858,
+      "sha256": "ff7470f93d6d7307a78849616b4828497a764a7dd749e38b7b3fb30d12041f5d"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.59",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.59_amd64.deb",
-      "size": 2114162,
-      "sha256": "92d02c53e7046327481f21d8a26e24aa13739a43681ba248d29468e483db6da0"
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.60_amd64.deb",
+      "size": 2115548,
+      "sha256": "9cd2b73f638749d5084f2627259516e97d53f2298c8531b978a739d8ce679145"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.59",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.59_amd64.deb",
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.60_amd64.deb",
       "size": 267790,
-      "sha256": "f93fc60e9b8d5d7f38bddc9e91ced917df9cf82efae159919f70448319f6c8fa"
+      "sha256": "565b18e35aa19be51fbfa0ab5e1da84d6838a9edb45c18ea0ab37782e9ef1a5e"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.59",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.59_amd64.deb",
-      "size": 231974,
-      "sha256": "b619c9087887d0d82f2b1668a3b513957b720459a1f1f6c0e7e1c0744720041d"
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.60_amd64.deb",
+      "size": 231976,
+      "sha256": "866b24cd767aae722d20eb950fe51649c8e0eb256acb00eb60ef580b8f1d580f"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.59",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.59_amd64.deb",
-      "size": 416096,
-      "sha256": "53e08032cf651764714262e7543e283759d2a88c1dec3ef20b08c3dd971cdf52"
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.60_amd64.deb",
+      "size": 416104,
+      "sha256": "dd117776cb4d89f7a86c54d5199e6cdea7bc71ae602184163b463be3ffbbd824"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.59",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.59_amd64.deb",
-      "size": 443030,
-      "sha256": "c80af48bb698d7e425d47792164775089949deb04fb6432d4e65846c5e41bee5"
+      "version": "1.0.60",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.60_amd64.deb",
+      "size": 443052,
+      "sha256": "4240f1c7a86800943cf137287d535252e6c2ed7e7b1f3670edf8abd56abdb773"
     }
   ]
 }
