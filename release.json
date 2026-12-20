@@ -1,60 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.60",
+  "version": "1.0.61",
   "channel": "stable",
-  "published_at": "2026-12-20T09:12:15+00:00",
-  "notes": "Add HyperiumOS Drop in Rust with Control Center & Settings widgets",
+  "published_at": "2026-12-20T09:28:15+00:00",
+  "notes": "Fix HyperiumOS Drop Control Center extension, systemd ConditionUser, and postinst",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.60_amd64.deb",
-      "size": 4848202,
-      "sha256": "62aad92cbd6b1deea2c9b255dd2a0910d011031485db99c7183cd3403508ca63"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.61_amd64.deb",
+      "size": 4848274,
+      "sha256": "f03801bbd5c1c170d6ec4f0b16aa521920a64fd54e204618be967ddea192e92c"
     },
     {
       "name": "hyperiumos-drop",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-drop_1.0.60_amd64.deb",
-      "size": 501858,
-      "sha256": "ff7470f93d6d7307a78849616b4828497a764a7dd749e38b7b3fb30d12041f5d"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.61_amd64.deb",
+      "size": 502072,
+      "sha256": "02b24b5ebfff265724444d0bde05fed4c641edf6b384845e24adb362858bc4c4"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.60_amd64.deb",
-      "size": 2115548,
-      "sha256": "9cd2b73f638749d5084f2627259516e97d53f2298c8531b978a739d8ce679145"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.61_amd64.deb",
+      "size": 2115542,
+      "sha256": "0db87dea8d0fb4a76f6182cd1245e3f9b20607d63e16d7ef34fda09fc09fe49b"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.60_amd64.deb",
-      "size": 267790,
-      "sha256": "565b18e35aa19be51fbfa0ab5e1da84d6838a9edb45c18ea0ab37782e9ef1a5e"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.61_amd64.deb",
+      "size": 267796,
+      "sha256": "cf7660cd19bf6370488a534ccabab9edda5e2e5340a2af94b8bf4125b21f2cd9"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.60_amd64.deb",
-      "size": 231976,
-      "sha256": "866b24cd767aae722d20eb950fe51649c8e0eb256acb00eb60ef580b8f1d580f"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.61_amd64.deb",
+      "size": 231980,
+      "sha256": "6f438b49d5b7a8310bafc75b7cefc35b793d43e3f0d85af7f5f60b042bb91829"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.60_amd64.deb",
-      "size": 416104,
-      "sha256": "dd117776cb4d89f7a86c54d5199e6cdea7bc71ae602184163b463be3ffbbd824"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.61_amd64.deb",
+      "size": 416094,
+      "sha256": "5d9e85b7311e8bd55189a65c47daca6386289745f0d764f82c9c8337790662f5"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.60",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.60_amd64.deb",
-      "size": 443052,
-      "sha256": "4240f1c7a86800943cf137287d535252e6c2ed7e7b1f3670edf8abd56abdb773"
+      "version": "1.0.61",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.61_amd64.deb",
+      "size": 443070,
+      "sha256": "27c7d6413524e12e365545eb6c4ebeca7acf9b7e404a77a0117a3b77a8262608"
     }
   ]
 }
