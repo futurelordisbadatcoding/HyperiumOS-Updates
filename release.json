@@ -1,60 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.72",
+  "version": "1.0.73",
   "channel": "stable",
-  "published_at": "2026-12-29T15:16:14+00:00",
-  "notes": "fix(jarvis): fix hand calibration freeze with tract-onnx 0.23 and GTK idle coalescing",
+  "published_at": "2026-12-29T15:31:01+00:00",
+  "notes": "perf(jarvis): decouple hand inference thread and eliminate V4L2/canvas lag",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.72_amd64.deb",
-      "size": 4850524,
-      "sha256": "f3b064340be78602cfddd241076a2c171e05e0b2de1776ba05bbcd33596410c9"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.73_amd64.deb",
+      "size": 4850370,
+      "sha256": "1e523a5779cdd0b1ab3d5e8e108358b90cc27438b868494d62342b752b0361c0"
     },
     {
       "name": "hyperiumos-drop",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-drop_1.0.72_amd64.deb",
-      "size": 684576,
-      "sha256": "199e0ac9aad08fe1e769bdda06b7dfae3800873270030859bee31c80651e8115"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.73_amd64.deb",
+      "size": 684554,
+      "sha256": "52f7a4291d4d7fc64bf4b465ee8c287502a04bd9d8485d74f401856c311c20bd"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.72_amd64.deb",
-      "size": 13987054,
-      "sha256": "a0fa98cd33724bc7675f6bf7393394604f48107190adaaca380f0465bf0fede7"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.73_amd64.deb",
+      "size": 13970536,
+      "sha256": "c17675dd3261d4b134d58a19f5f58e131b1fed4960df2b8dea094b0d81bae49c"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.72_amd64.deb",
-      "size": 267470,
-      "sha256": "6fad22bcafea35e68026a370d908f3cddfa339b160e8d34a5e2e791125175035"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.73_amd64.deb",
+      "size": 267466,
+      "sha256": "ae9ed3f6f3226650ea55524418b0567f785951f655c9d1fcdad79071080ecd1d"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.72_amd64.deb",
-      "size": 231374,
-      "sha256": "ad7ce198c4d4763ccff3de4c5a79d4a45a5cbdf6143c4aa9ea070468ee13beee"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.73_amd64.deb",
+      "size": 231358,
+      "sha256": "5b33c62c2698e86fe895a8dbf2fdfe34f0d90f4207eccf98bccd82dd3e35b25f"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.72_amd64.deb",
-      "size": 415798,
-      "sha256": "86d2c39a63df32930f801d6c1d94c3fda5965f396475a49fef1e4f934833b014"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.73_amd64.deb",
+      "size": 415806,
+      "sha256": "a2ba0f5b5b722bc4cb683093b2125369d567d2f90fdc3606e8f11ad5ae768080"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.72",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.72_amd64.deb",
-      "size": 439918,
-      "sha256": "d914ba4e94a43d224d1704eae2d524fbfe4d83f99584d985b85c8e13eaf5d2cc"
+      "version": "1.0.73",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.73_amd64.deb",
+      "size": 440578,
+      "sha256": "1d0a61c785e09657869eafe613c9c70b097a08687ad1eed2498df60b14cf9fd4"
     }
   ]
 }
