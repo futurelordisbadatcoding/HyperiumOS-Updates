@@ -1,60 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.76",
+  "version": "1.0.77",
   "channel": "stable",
-  "published_at": "2026-12-29T16:45:58+00:00",
-  "notes": "feat(hologram): add Jarvis diagnostics telemetry and hands-free voice loop",
+  "published_at": "2026-12-29T17:14:10+00:00",
+  "notes": "fix(jarvis): fix daemon systemd startup, UDS state_change sync, and clean-mic VAD gate",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.76_amd64.deb",
-      "size": 4850558,
-      "sha256": "2bee5f8554dc5ccbe7b4c7eb9fdee07fdcc709b3c980ad411c62f820d1a87e3c"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.77_amd64.deb",
+      "size": 4850342,
+      "sha256": "305162fa139b63d08fe5d3b05cbe402dcfd32cb481400544d95612b077348edd"
     },
     {
       "name": "hyperiumos-drop",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-drop_1.0.76_amd64.deb",
-      "size": 684588,
-      "sha256": "3b7fcb6b3fce7ff7ba1bd8280956aae2384db3547bfbb73762b9399506131caf"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.77_amd64.deb",
+      "size": 684570,
+      "sha256": "4954e7c2978ad82b2144594492c3e9d05a917478521beb1fb6a6a13315d68c3f"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.76_amd64.deb",
-      "size": 14048878,
-      "sha256": "631bd7472aec2c7fae7ca284d8fd9a2d70025b740c937354a7ca6aea83c752f4"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.77_amd64.deb",
+      "size": 14052512,
+      "sha256": "6e5d0b75e9868bbaa0b3a4b9e6e5a23d1b7fb4d582f781eba0e013c588f8ca4b"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.76_amd64.deb",
-      "size": 267468,
-      "sha256": "bab5206d2a38e25b80b517b40aca78d247244e5bf71593fde2aaf877cef3b396"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.77_amd64.deb",
+      "size": 267446,
+      "sha256": "7db500e6c00a5b39904add27ce3c082e423f21b1d7c228f0c024efe6e6317957"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.76_amd64.deb",
-      "size": 231362,
-      "sha256": "2ce5763952218ed925611f3c9a708f726a9d8b3b48a4d80b59c24c3a8db6f9f2"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.77_amd64.deb",
+      "size": 231348,
+      "sha256": "25693640d6bec9c2d78c3264050f63a451d840a0c166501c57f6bb1efb856490"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.76_amd64.deb",
-      "size": 415838,
-      "sha256": "9b02b8486c2b64aa6192d4ace45616cad8b4b7c084729afe39dec12e3766daf3"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.77_amd64.deb",
+      "size": 415828,
+      "sha256": "99ce680e812e99eaf2ed73954861e1f5878380488ddd1c1eeb7d5e3bcc5d8487"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.76",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.76_amd64.deb",
-      "size": 440526,
-      "sha256": "fe42316ae1a5a258065affdb7f4b7e00ac68ea7c2dd9292a4c6ccfe6780777c7"
+      "version": "1.0.77",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.77_amd64.deb",
+      "size": 440516,
+      "sha256": "224d8733eb4def42a9006c5f1babdb3a2c68016ab49eea0b974dbf7fe2730401"
     }
   ]
 }
