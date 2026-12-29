@@ -1,60 +1,60 @@
 {
   "product": "HyperiumOS",
-  "version": "1.0.70",
+  "version": "1.0.71",
   "channel": "stable",
-  "published_at": "2026-12-29T14:29:58+00:00",
-  "notes": "feat(jarvis): add monochrome calibration preview and 3D hologram GUI to HyperiumAI Hand Control",
+  "published_at": "2026-12-29T14:48:48+00:00",
+  "notes": "feat(jarvis-settings): add Hand Control calibration and Hologram GUI section",
   "url": "https://futurelordisbadatcoding.github.io/HyperiumOS-Updates",
   "signed": true,
   "packages": [
     {
       "name": "hyperiumos-branding",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-branding_1.0.70_amd64.deb",
-      "size": 4850382,
-      "sha256": "c38cd80057322fd5a763969dc49dd7f01048dbf83bbd7eb4e83f2dd2a592fd90"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-branding_1.0.71_amd64.deb",
+      "size": 4850602,
+      "sha256": "5aa51060dee9a8a4b75d8f10cd5730ef2cdc276b2647053a40fc9e997082ee29"
     },
     {
       "name": "hyperiumos-drop",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-drop_1.0.70_amd64.deb",
-      "size": 684582,
-      "sha256": "d75bc44e04f14381793b71c850e78bcad22cb2630d9680fd3f9c968487e21691"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-drop_1.0.71_amd64.deb",
+      "size": 684532,
+      "sha256": "4afb79f48201a877dc1cc9056f9344958f92f32e8bc9221a986016591668ab56"
     },
     {
       "name": "hyperiumos-jarvis",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.70_amd64.deb",
-      "size": 11372970,
-      "sha256": "49eb744a42c191388c35f5a476b17c97e1ddcec80d601b0df8fbeb946184d80b"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-jarvis_1.0.71_amd64.deb",
+      "size": 11379988,
+      "sha256": "fef61bc8cd94ecef6fd4479aa64a2ef6a663a4a279abe5b068334b2af1e70792"
     },
     {
       "name": "hyperiumos-store",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-store_1.0.70_amd64.deb",
-      "size": 267460,
-      "sha256": "bd429acf5a1c9c66320542f4623c3cd580660479edbc181cf532bb20d299ad0d"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-store_1.0.71_amd64.deb",
+      "size": 267442,
+      "sha256": "934fb37865ab977fa88447c0968944f21894ce603e15f6a1e78e0f8a542a1cdc"
     },
     {
       "name": "hyperiumos-sysmon",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.70_amd64.deb",
-      "size": 231358,
-      "sha256": "c41b041f34c52cbc6abd9b4bfabf1adc5c7048e15cee7efa950d9864f65f03f0"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-sysmon_1.0.71_amd64.deb",
+      "size": 231360,
+      "sha256": "a52f61a35921dc5f5af4e9282aaff1baed96184ece2218aa2135880f3efb50e5"
     },
     {
       "name": "hyperiumos-task-manager",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.70_amd64.deb",
-      "size": 415798,
-      "sha256": "5d1029441904557e411ba6d519832f1ba32e9de2ed48b4a4024f4a084c52ff3b"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-task-manager_1.0.71_amd64.deb",
+      "size": 415794,
+      "sha256": "c568f320ca61ca15cdee14ed81df3da9810044184b73b87ef51d816817f214c9"
     },
     {
       "name": "hyperiumos-updater",
-      "version": "1.0.70",
-      "filename": "apt/pool/main/hyperiumos-updater_1.0.70_amd64.deb",
-      "size": 440578,
-      "sha256": "90030509da1ae5bc530c402e46118d0ec2a7a9b9171d2b5c4f89a6ae2fa5090c"
+      "version": "1.0.71",
+      "filename": "apt/pool/main/hyperiumos-updater_1.0.71_amd64.deb",
+      "size": 440576,
+      "sha256": "f9d472acfe4159a22f6ab7141d370a5113d30c59219d3fdf44742465c15d4dad"
     }
   ]
 }
